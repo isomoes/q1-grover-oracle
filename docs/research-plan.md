@@ -4,7 +4,19 @@ Initialized 2026-09-10 from survey direction D1 and entries A04, A10, A11, A16, 
 
 ## Research question and objective
 
-**Decision, 2026-11-23:** As the number of available logical qubits decreases, which operations in a complete AES-128 Grover iteration must wait or be recomputed? Can we predict where parallel execution stops being possible, and construct a shallower iteration at the same width?
+### Component study
+
+**[Decision, 2026-12-18](../apaper/synthesis/first-paper-scope-2026-12-18.md):** The first paper takes a reversible component as its unit of study. Its main claim must be meaningful and testable at the component boundary. The specific component, mathematical method, and resource metric remain open.
+
+The first deliverable is a comparison of candidate components. For each, state the proposed claim in one sentence, identify the closest prior result and its assumptions, and give an example that would distinguish the two. Retire a candidate if the existing result already covers it.
+
+1. **Abstract the component.** Specify the legal inputs, outputs, preserved registers, phase convention, and initial and final states of temporary or borrowed wires. Make any reliance on the caller explicit.
+2. **Develop the mathematics.** State the assumptions and work through a small example and a boundary case. Separate proved statements from predictions and identify what could falsify a prediction.
+3. **Check the implementation.** Test conformance independently of resource measurements. Match the interface and cost model when comparing implementations. Record the claim, cases, and observable in the [experiment record](../apaper/result/template.md) before measuring.
+
+### Long-term application
+
+**Original question, 2026-11-23:** As the number of available logical qubits decreases, which operations in a complete AES-128 Grover iteration must wait or be recomputed? Can we predict where parallel execution stops being possible, and construct a shallower iteration at the same width?
 
 This question matters for concrete security estimates. [NIST's PQC evaluation criteria, §4.A.5](https://csrc.nist.gov/CSRC/media/Projects/Post-Quantum-Cryptography/documents/call-for-proposals-final-dec-2016.pdf) use key search on a 128-bit-key block cipher such as AES-128 as the Category 1 reference. Grover's query count does not price an iteration. In [P03, §3.5, Eqs. (8)–(10)](https://eprint.iacr.org/2019/1146), a shorter iteration can reduce the number of processors needed to meet a deadline.
 
@@ -14,7 +26,7 @@ $$
 d^*_{\mathcal F}(B)=\min_{\sigma\in\mathcal F:\;W_{\mathrm{peak}}(\sigma)\le B} D_{\mathrm{full}}(\sigma).
 $$
 
-Here $D_{\mathrm{full}}$ is the scheduled depth of **one complete phase oracle followed by the key-register diffuser**. A feasible schedule gives an upper bound. The first deliverable is a baseline width–depth table with a trace explaining what sets the depth at each budget. The choice of optimization method follows that diagnosis. No baseline frontier or depth bound has yet been established here.
+Here $D_{\mathrm{full}}$ is the scheduled depth of **one complete phase oracle followed by the key-register diffuser**. A feasible schedule gives an upper bound. The application study starts with a baseline width–depth table and a trace explaining what sets the depth at each budget. No baseline frontier or depth bound has yet been established here.
 
 ## Model and oracle contract
 
@@ -40,7 +52,7 @@ Matching the transcript is distinct from identifying the original secret key. Un
 
 ## Initial implementation scope
 
-Start with AES-128 and fixed classical pairs. Implement and validate the components in this order: classical reference encryption; reversible S-box and linear layer; coherent key schedule; full encryption and inverse; equality checks and their conjunction; phase marking and cleanup; key-register diffuser.
+For the first paper, implement the selected component and its independent checks. The following sequence applies to the later AES-128 study with fixed classical pairs: classical reference encryption; reversible S-box and linear layer; coherent key schedule; full encryption and inverse; equality checks and their conjunction; phase marking and cleanup; key-register diffuser.
 
 Pin the cipher specification, bit ordering, gate semantics, compiler, decomposition rules, and dependency versions before reporting results. Use the Python + Qiskit environment selected below, and record the original toolchain separately when reproducing a baseline artifact.
 
@@ -57,6 +69,8 @@ Validation uses two IR backends: a classical bit-level simulator for basis-state
 Use Q# author artifacts to reproduce published baselines and cross-check the Python + Qiskit implementations. Pin the original artifact and toolchain first (G03's estimates come from the classic QDK trace simulator, whose cost model differs from the modern QDK resource estimator), then explain any differences introduced by porting. Python, Qiskit, and simulator versions will be selected and locked when the executable environment is initialized; this decision records the stack, not a completed installation or reproduction.
 
 ## Baselines and proposed experiments
+
+Select the component baseline from work with a matching specification. The table and bottleneck study below apply to the long-term application. Reproducing a complete AES oracle is optional for a standalone component claim.
 
 First reproduce the resource point the authors actually report. Record any port or extension to the two-pair iteration separately. For comparisons, fix the transcript, success target, diffuser, topology, gate decomposition, timing and permitted ancillas. Keep strictly unitary and measurement-assisted results in separate tables; in the latter, fix the measurement-to-correction latency within each comparison. Replacing a measurement-assisted step with a unitary circuit produces an adaptation that must be costed again.
 
@@ -78,7 +92,7 @@ After the unitary scheduling study, test measurement-assisted cleanup (G07) unde
 
 ## Resource accounting
 
-Record each of the following separately for encryption, the phase oracle, one Grover iteration, and the complete search:
+Record the applicable quantities for each component implementation. If evaluating a larger circuit, report encryption, the phase oracle, one Grover iteration, and the complete search separately for each scope measured.
 
 | Quantity | Definition or reporting rule |
 |---|---|
@@ -98,6 +112,12 @@ Translate a frontier point with iteration depth $d$ and **actual** peak width $w
 The first release reports logical resources. A later physical estimate must name an error-correction scheme, error rates, clock assumptions, state factories, and a failure budget. Logical D×W is not a physical runtime estimate.
 
 ## Completion criteria for the first research result
+
+The component result should stand on its own if the application tables are removed. State the contribution relative to the closest work, supply a checkable argument or construction, and publish independent correctness checks and reproducible measurements for the claimed cases. An optimality claim requires a matching bound in the same model. A method that automates a manual step should document the remaining manual choices and demonstrate its scope across instances.
+
+Report any integration experiment separately. Claims about full-iteration cost require evidence at that scope.
+
+## Evidence for full-iteration claims
 
 For a flagship cryptology submission (CRYPTO, EUROCRYPT or ASIACRYPT), pursue either of two claims:
 

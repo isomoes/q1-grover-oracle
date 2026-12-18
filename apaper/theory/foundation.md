@@ -199,6 +199,6 @@ This identity is an accounting rule, not a measured AES estimate.
 The wire count $128+w$ is an upper bound on width only. Width with reuse, and
 depth, require an actual circuit schedule and ancilla lifetimes, which the IR provides.
 Measurement-assisted uncomputation requires its own semantics and accounting.
-The immediate implementation objective is therefore to supply a concrete AES
+The next step for the AES formalization is to supply a concrete AES
 predicate circuit satisfying the proved contract, then attach the matched
 resource measurements required by the research plan.

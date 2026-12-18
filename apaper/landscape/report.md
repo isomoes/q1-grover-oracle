@@ -2,6 +2,18 @@
 
 **Original core search and cutoff:** 2026-09-27. **Core recent window:** 2024-09-27–2026-09-27. **Core coverage:** preliminary; 20 papers, five overlapping routes. Later targeted updates follow.
 
+## 2026-12-18：首篇论文的研究范围
+
+[首篇选题决策](../synthesis/first-paper-scope-2026-12-18.md)已确定以组件为研究单位。下面分别核对“整体是否接近极限”和“组件是否少有人研究”。保留原核心图与截止日。
+
+| 范围 | 定向核查 | 证据支持到哪里 |
+|---|---|---|
+| R01：黑盒查询与具体电路 | P36 Christof Zalka，[Grover's quantum searching algorithm is optimal](https://arxiv.org/html/quant-ph/9711070v2#S1)，1997 首稿，[Phys. Rev. A 1999](https://doi.org/10.1103/PhysRevA.60.2746)，v2 摘要和 §1；[P14 期刊摘要](https://cic.iacr.org/p/2/1/25) | P36 在单一标记项的黑盒模型下收紧 P18 的查询界。P14 的 78 个实现分属三种密钥长度。两者都不能给出固定宽度下完整迭代实现距最优深度的差距。 |
+| R02：非线性组件 | [P05 摘要](https://eprint.iacr.org/2025/212)、[P06 摘要](https://eprint.iacr.org/2025/1494)与[既有选段记录](../papers/P06/reading.md)、[P22 v2 §§III–IV](https://arxiv.org/html/2503.06097v2) | 同一组件已有通用构造、专门构造和更小子组件的研究。P06 表 3、表 4 和附录 G 分别对应不同范围，不能直接外推改进幅度。 |
+| R03：线性组件 | [P28 v2 §4.5 表 3 及脚注](https://arxiv.org/html/2511.18226v2#S4.T3)；P37 Namil Kim、Seungjun Baek、Wonwoo Song、Jongsung Kim，[Synthesizing Low-Depth Circuits of Linear Layers](https://eprint.iacr.org/2026/3296)，2026-12-13 发布，预印本摘要 | P28 在宽度 32 的同一组件上列出手工实现和算法 3 均为深度 10、105 个 CNOT；摘要所说多两个门对应算法 2。算法 3 针对特定手工子任务。P37 继续报告该组件的新结果，尚未独立核对。 |
+
+近期窗口为 2024-12-18 至 2026-12-18，P36 另行追溯。aPaper 的 IACR 检索命中 P05、P06、P22，却漏掉原站可查的 P37；补查 IACR、arXiv 与 APS。这里用代表作判断研究范围，未统计论文密度、复现资源或建立同条件排名。
+
 ## 2026-11-23：R04 × R05 的第一个数学问题
 
 [选题推导与判别实验](../synthesis/algebra-aware-cleanup-2026-11-23.md)：固定 AES 组件，考察两条数据链共享轮密钥时，能否从仍存活的线性组合便宜地清零或重建中间字，并在给定宽度下缩短完整迭代。P02 §3.2.2 已有按需 XOR 重建；P03 修正版 §6.1/Fig. 8 已有双分支基线。

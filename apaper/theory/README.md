@@ -9,6 +9,8 @@ accounting requirements.
 
 ## From a research question to an experiment
 
+For the [first paper](../../docs/research-plan.md#component-study), start with a component specification, a mathematical claim, and a boundary case. The AES formalization milestones below belong to the longer-term application.
+
 When a question depends on a theoretical prediction, use the [experiment skill](../../.agents/skills/research-experiment/SKILL.md) to identify the smallest model that expresses it. Keep reusable abstractions here; cite the definition or theorem in the [experiment record](../result/template.md) and identify the output that tests its prediction. Empirical comparisons, reproductions, and exploratory measurements can start directly from a protocol. An observation on one instance is not a proof for all instances.
 
 ## Build

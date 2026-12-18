@@ -4,13 +4,13 @@ Research on optimizing quantum circuits for complete Grover key-search oracles a
 
 Q1 allows local quantum computation while queries to the target's secret-key encryption interface remain classical. A reversible implementation of the public cipher with a candidate key in superposition is therefore part of the local attack computation.
 
-This repository starts from direction **D1** of the [post-quantum symmetric cryptography survey](https://github.com/isomoes/paper-plan/blob/23c2b0707c7f9d5c19ed243f119208344dc5307a/docs/research-pq-symmetric/survey.md). Its initial target is AES-128; AES-192/256 and a second primitive are follow-up comparisons after the baseline is reproducible.
+This repository starts from direction **D1** of the [post-quantum symmetric cryptography survey](https://github.com/isomoes/paper-plan/blob/23c2b0707c7f9d5c19ed243f119208344dc5307a/docs/research-pq-symmetric/survey.md). AES-128 is the first planned application; AES-192/256 and a second primitive are follow-up comparisons.
 
 ## Research question
 
-At a fixed logical-qubit budget, how shallow can a complete AES-128 Grover iteration be? As the budget shrinks, which operations must wait or be recomputed, and which delays can a different circuit avoid?
+**First paper (2026-12-18):** A reversible component is the unit of study. The [first study](docs/research-plan.md#component-study) will define a component or family, state a mathematical claim about it, and test the claim against independently checked implementations. The [scope decision](apaper/synthesis/first-paper-scope-2026-12-18.md) leaves the specific component and method open.
 
-The [first study](docs/research-plan.md#bottleneck-study) will compare low-depth and low-width designs using the same two-pair phase oracle contract and the same diffuser. Critical-path traces will guide the choice of method. The target is either a reproducibly shallower iteration at matched resources or a construction with a matching or near-matching depth lower bound in a stated model.
+**Long-term application:** At a fixed logical-qubit budget, how shallow can a complete AES-128 Grover iteration be? The [full-circuit study](docs/research-plan.md#bottleneck-study) has separate baselines and evidence requirements.
 
 ## Implementation environment
 
@@ -30,14 +30,13 @@ The [first study](docs/research-plan.md#bottleneck-study) will compare low-depth
 
 ## Initial milestones
 
-- [ ] Pin the corrected AES baseline from Jaques et al. and its implementation revision.
-- [ ] Reproduce the corrected two-pair AES-128 phase-oracle resource point and cost the diffuser separately.
-- [ ] Validate encryption, phase marking, and workspace cleanup independently.
-- [ ] Normalize the shallow P14 and narrow P06 designs; trace where the complete iteration waits or recomputes as width decreases.
-- [ ] Test a construction or depth bound for the observed bottleneck and report its scope.
-- [ ] Release commands, pinned dependencies, circuits, and measured result tables.
+- [x] Adopt the component as the unit of study for the first paper.
+- [ ] Compare candidate components with the closest prior work and select a question that can be answered independently.
+- [ ] Specify the interface, resource assumptions, and a claim with a worked example and a boundary case.
+- [ ] Develop the argument and state what an independent implementation should demonstrate.
+- [ ] Check correctness and evaluate the component under matched conditions. Release the evidence and reproduction commands.
 
-**Status:** research scaffold with a [Lean 4 foundation](apaper/theory/README.md) for transcript matching and signed-basis phase-oracle correctness. Concrete AES circuit implementations and benchmark results are pending.
+**Status:** component selection. The [Lean 4 foundation](apaper/theory/README.md) covers transcript matching and signed-basis phase-oracle correctness. Component benchmarks are pending.
 
 The companion project, [Quantum Symmetric Distinguishers](https://github.com/isomoes/quantum-symmetric-distinguishers), studies structural distinguishers and the assumptions needed to turn them into attacks.
 
