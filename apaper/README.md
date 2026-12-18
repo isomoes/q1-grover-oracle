@@ -10,6 +10,8 @@ Keep the field map, paper reading records, synthesis, models, experiment code, a
 
 The map contains 20 core papers and five routes, searched on 2026-09-27 with preliminary coverage. Its evidence-reading levels describe source inspection, not the user's understanding.
 
+2026-12-18：[电路表示与正确性验证](landscape/report.md#2026-12-18电路表示与正确性验证)：建议用带寄存器接口的组件描述电路，从同一份门序列派生依赖图，分别记录仿真、等价检查和证明的结论。P30–P35 为方法补充，保留原工程选型。
+
 2026-11-23：[从理论到代码的首选切口](synthesis/algebra-aware-cleanup-2026-11-23.md)：用二元线性关系决定哪些轮密钥中间字可清理，在两条数据链共享轮密钥时比较调度。新增 P29 作为方法先例；例中的两层 CNOT 是局部门推导，非 AES 端到端结果。
 
 2026-11-11：完成[两条选题路线的定向评估](synthesis/route-assessment-2026-11-11.md)，新增 P21–P28 八篇竞争者／方法先例；原 20 篇核心图保留历史覆盖。建议以已有指标上的完整 oracle 方法改进为主，以宽度和测量反馈约束下的评价为辅；尚无本地资源复现或已证新颖性。
@@ -31,6 +33,7 @@ Create `papers/<paper-id>/` when reading begins. Keep paper identity, versions, 
 
 ## Later synthesis
 
+- [2026-12-18：形式化验证支撑核心创新（全项目已采纳）](synthesis/formal-verification-2026-12-18.md)：论文给出完整论证，Lean 重点核验关键新增步骤。引用前人成果时核对假设，实现检查与测量结果另列。
 - [2026-12-18：第一篇论文以组件为研究单位（已采纳）](synthesis/first-paper-scope-2026-12-18.md)：先比较候选组件的理论问题、已有结果和独立验证条件；具体组件与方法待选。
 - [2026-11-23：线性关系与可逆清理调度](synthesis/algebra-aware-cleanup-2026-11-23.md)：截面秩判据、一个 AES 密钥扩展例子及两轮对照实验。
 - [2026-11-11：已有指标优化与新评价角度的选题评估](synthesis/route-assessment-2026-11-11.md)：竞争者、已有先例、DW/D²W 的场景区别、推荐问题和首轮验证门槛。

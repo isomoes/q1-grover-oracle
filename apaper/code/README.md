@@ -36,6 +36,8 @@ Follow the [research plan](../../docs/research-plan.md#resource-accounting), wit
 
 For a component comparison, pin the closest implementation with the same interface. Check the specified outputs, phases, and workspace restoration before interpreting any resource difference.
 
+Use [formal verification](../../docs/research-plan.md#formal-verification-scope) for the key mathematical claim. When a test relies on a theorem, link its [declaration](../theory/README.md#proof-evidence), explain how the tested case meets its hypotheses, and identify any unchecked translation from model to code. Keep implementation checks and measurements independent. Routine tests and baseline reproductions need no new Lean proof.
+
 ### Later AES integration study
 
 1. Start with P03/G03's corrected AES implementation and pin its author artifact and original Q# toolchain. Establish reproduced counts or an explained reproduction gap before using it as a numerical baseline.

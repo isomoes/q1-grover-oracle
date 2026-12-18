@@ -1,8 +1,10 @@
 # Foundation: Q1 Grover key search on AES-128
 
-The first proof target is a clean phase oracle for a fixed classical transcript.
-This gives AES circuit development a precise correctness contract before gate
-counts or attack-success estimates are attached to an implementation.
+This note separates the existing Lean results from assumptions and published
+background for the [long-term application](../../docs/research-plan.md#long-term-application).
+Sections 2, 3 and 5 name the checked declarations. Section 4 records standard
+theory for reference. The [verification policy](../../docs/research-plan.md#formal-verification-scope)
+selects new proof obligations by their role in the original contribution.
 
 ## 1. Cipher and classical data
 
@@ -16,10 +18,10 @@ $$
 
 `BlockCipher` stores these functions and inverse laws. The AES specialization
 uses `BitVec 128` for both spaces. A value of `AES128.CipherModel` currently
-provides only this interface; conformance to AES requires a concrete definition
-and proofs against [FIPS 197-upd1, May 9, 2023](https://doi.org/10.6028/NIST.FIPS.197-upd1).
-The byte-to-state mapping and key-schedule representation belong to that next
-definition.
+provides only this interface. A formal claim of AES conformance would also
+require a concrete definition and proofs against
+[FIPS 197-upd1, May 9, 2023](https://doi.org/10.6028/NIST.FIPS.197-upd1),
+including the byte-to-state mapping and key-schedule representation.
 
 Fix one secret key $K_\star$ and collect
 
@@ -27,7 +29,7 @@ $$
 T=((P_1,C_1),\ldots,(P_r,C_r)),\qquad C_i=E_{K_\star}(P_i).
 $$
 
-The initial experiment requires $r\geq1$ and distinct plaintexts. `Q1Data`
+The application model assumes $r\geq1$ and distinct plaintexts. `Q1Data`
 records these two conditions; `Transcript.Matches cipher data secret` records
 consistency with a particular secret. `Transcript.collect` describes classical
 data generation from a fixed key, and `Q1Data.ofCollect` packages collected data
@@ -36,8 +38,8 @@ with both conditions (`Q1Data.ofCollect_matches` gives consistency).
 The quantum search receives the public cipher and the classical transcript.
 Candidate-key evaluation of $E_K$ is local quantum computation. The secret-key
 target supplies classical data, and the model assumes no QRAM. This static
-interface expresses the intended Q1 setting; a query-counted security game is
-a separate formalization task.
+interface expresses the intended Q1 setting. A query-counted security game
+lies outside its scope.
 
 ## 2. Marked keys and the recovery objective
 
@@ -134,12 +136,12 @@ semantic information and contributes no physical qubit. The toy examples
 check marked and unmarked signs, composition with an existing minus sign, and
 cleanup after both a flag and a scratch bit become nonzero.
 
-Both Lean results use signed-basis semantics. Its complex-linear extension,
-unitarity, and action on arbitrary superpositions are subsequent proof targets.
-Relative-phase circuit substitutions also need phase-aware refinement proofs.
+Both Lean results use signed-basis semantics. Their statements do not cover
+the complex-linear extension, unitarity, or arbitrary superpositions.
+Claims about relative-phase substitutions need separate phase-aware justification.
 The current `Reversible` interface specifically models phase-free permutations,
 and the gate layer has fixed wires with no measurement. The [theory README](README.md#scope-relative-to-the-circuit-ir)
-lists what the project circuit IR models beyond this fragment and the planned extension.
+lists the limits of this fragment and when to extend it.
 
 `flagComputation` supplies the ideal XOR specification
 $(K,b)\mapsto(K,b\oplus f_T(K))$. Its existence proves no implementation cost.
@@ -148,7 +150,7 @@ physical flag and its marking gate have already been constructed.
 
 ## 4. From the oracle to a Grover attack
 
-The next mathematical layer starts in the uniform key state
+The standard analysis starts in the uniform key state
 
 $$
 |s\rangle=\frac{1}{\sqrt N}\sum_{K\in\mathcal K}|K\rangle,
@@ -167,18 +169,18 @@ $$
 \Pr[f_T(K_{\mathrm{out}})=1]=\sin^2((2j+1)\theta).
 $$
 
-This is the standard Grover target statement, recorded in the research plan
-and [reference G01](../../docs/reference.md); it is not yet proved in this Lean
-library. The approximation $j\approx(\pi/4)\sqrt{N/M}$ assumes known $M$ in
+This formula is background for the [application model](../../docs/research-plan.md#model-and-oracle-contract).
+See [P03, corrected 2023-06-07, §2.1, p. 4](../papers/P03/notes.md#n01)
+for the source and assumptions. The local Lean library does not prove it.
+The approximation $j\approx(\pi/4)\sqrt{N/M}$ assumes known $M$ in
 the small-$M$ regime. Unknown $M$, iteration rounding, retries, and any
 additional verification data need explicit treatment in the attack model.
 For $M=0$ no key can pass; for $M=N$ every measured key matches the transcript.
 Neither boundary case uses the two-dimensional marked/unmarked decomposition.
 
-The proof order is finite complex-state semantics, linear lifting of the oracle,
-the diffuser, the invariant marked/unmarked subspace, and then its rotation and
-measurement probabilities. Original-secret success must additionally use the
-uniqueness condition or analyze ambiguity among matching keys.
+When applying this result, justify that the stated assumptions still hold.
+Original-secret success must additionally use the uniqueness condition or
+analyze ambiguity among matching keys.
 
 ## 5. Resource interface
 
@@ -199,6 +201,6 @@ This identity is an accounting rule, not a measured AES estimate.
 The wire count $128+w$ is an upper bound on width only. Width with reuse, and
 depth, require an actual circuit schedule and ancilla lifetimes, which the IR provides.
 Measurement-assisted uncomputation requires its own semantics and accounting.
-The next step for the AES formalization is to supply a concrete AES
-predicate circuit satisfying the proved contract, then attach the matched
-resource measurements required by the research plan.
+Any claim about a concrete implementation requires evidence linking that
+implementation to the model. Report measurements in the
+[experiment record](../result/template.md) separately from the checked identity.

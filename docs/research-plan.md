@@ -11,7 +11,7 @@ Initialized 2026-09-10 from survey direction D1 and entries A04, A10, A11, A16, 
 The first deliverable is a comparison of candidate components. For each, state the proposed claim in one sentence, identify the closest prior result and its assumptions, and give an example that would distinguish the two. Retire a candidate if the existing result already covers it.
 
 1. **Abstract the component.** Specify the legal inputs, outputs, preserved registers, phase convention, and initial and final states of temporary or borrowed wires. Make any reliance on the caller explicit.
-2. **Develop the mathematics.** State the assumptions and work through a small example and a boundary case. Separate proved statements from predictions and identify what could falsify a prediction.
+2. **Develop the mathematics.** State the assumptions and work through a small example and a boundary case. Identify the new inference that carries the claim and select it for [formal verification](#formal-verification-scope). Separate proved statements from predictions and identify what could falsify a prediction.
 3. **Check the implementation.** Test conformance independently of resource measurements. Match the interface and cost model when comparing implementations. Record the claim, cases, and observable in the [experiment record](../apaper/result/template.md) before measuring.
 
 ### Long-term application
@@ -27,6 +27,20 @@ d^*_{\mathcal F}(B)=\min_{\sigma\in\mathcal F:\;W_{\mathrm{peak}}(\sigma)\le B} 
 $$
 
 Here $D_{\mathrm{full}}$ is the scheduled depth of **one complete phase oracle followed by the key-register diffuser**. A feasible schedule gives an upper bound. The application study starts with a baseline width–depth table and a trace explaining what sets the depth at each budget. No baseline frontier or depth bound has yet been established here.
+
+## Formal verification scope
+
+**Project decision, 2026-12-18:** Use Lean 4 to substantiate the central mathematical contribution. The paper must give a complete argument. Machine checking focuses on the new theorem, its essential lemmas, and any new step needed to apply an existing result.
+
+| Part of the argument | Evidence to supply |
+|---|---|
+| Established result, including standard Grover analysis | Cite the source and exact result. State its hypotheses and explain why they hold here. |
+| Original mathematical step | Give the proof and identify the precise statement to check in Lean. Keep external premises explicit. The step claimed as new must itself be proved. |
+| Implementation or performance claim | Supply independent correctness checks and reproducible measurements for the stated cases. A theorem about a model applies to an implementation only to the extent that their correspondence is established. |
+
+Revisit an inherited argument if its assumptions change, a necessary step is missing or disputed, or that step becomes part of the contribution. Resolve the affected inference or narrow the claim. Reproving standard search theory, all existing components, or the entire application is outside the default scope.
+
+For a claim described as formally verified, link the [checked declaration and its hypotheses](../apaper/theory/README.md#proof-evidence) and identify any remaining obligations. Report written proofs, open conjectures, and experimental observations separately. The [decision note](../apaper/synthesis/formal-verification-2026-12-18.md) illustrates how to select a proof target.
 
 ## Model and oracle contract
 
@@ -115,7 +129,7 @@ The first release reports logical resources. A later physical estimate must name
 
 The component result should stand on its own if the application tables are removed. State the contribution relative to the closest work, supply a checkable argument or construction, and publish independent correctness checks and reproducible measurements for the claimed cases. An optimality claim requires a matching bound in the same model. A method that automates a manual step should document the remaining manual choices and demonstrate its scope across instances.
 
-Report any integration experiment separately. Claims about full-iteration cost require evidence at that scope.
+For each core claim, identify the new step, its evidence, and what remains outside the [verified scope](#formal-verification-scope). Report any integration experiment separately. Claims about full-iteration cost require evidence at that scope.
 
 ## Evidence for full-iteration claims
 

@@ -12,6 +12,10 @@ This repository starts from direction **D1** of the [post-quantum symmetric cryp
 
 **Long-term application:** At a fixed logical-qubit budget, how shallow can a complete AES-128 Grover iteration be? The [full-circuit study](docs/research-plan.md#bottleneck-study) has separate baselines and evidence requirements.
 
+## Formal verification
+
+Lean 4 provides evidence for the **original mathematical contribution**. Give the full argument in the paper, check the key new steps in Lean, and cite established results after checking their assumptions. The [verification policy](docs/research-plan.md#formal-verification-scope) applies across the project. Implementation checks and performance measurements supply separate evidence.
+
 ## Implementation environment
 
 **Python + Qiskit** is the selected environment for quantum circuit implementation and optimization experiments (decision: 2026-11-11). Project-specific resource accounting tracks ancilla lifetimes, scheduling, and measurement/feed-forward dependencies. Q# author artifacts serve as reproduction and cross-check baselines. See the [implementation guide](apaper/code/README.md) and [research plan](docs/research-plan.md#implementation-environment).
@@ -25,7 +29,7 @@ This repository starts from direction **D1** of the [post-quantum symmetric cryp
 - [Papers we have read (issue #1)](https://github.com/isomoes/q1-grover-oracle/issues/1)
 - [BibTeX bibliography](docs/references.bib)
 - [Experiment record template](apaper/result/template.md)
-- [Theory and Lean 4 formalization](apaper/theory/README.md)
+- [Theory and Lean 4 proof evidence](apaper/theory/README.md)
 - [Experiment code](apaper/code/README.md)
 
 ## Initial milestones
@@ -33,10 +37,10 @@ This repository starts from direction **D1** of the [post-quantum symmetric cryp
 - [x] Adopt the component as the unit of study for the first paper.
 - [ ] Compare candidate components with the closest prior work and select a question that can be answered independently.
 - [ ] Specify the interface, resource assumptions, and a claim with a worked example and a boundary case.
-- [ ] Develop the argument and state what an independent implementation should demonstrate.
+- [ ] Develop the argument, check the key new theorem or lemma in Lean, and state what an independent implementation should demonstrate.
 - [ ] Check correctness and evaluate the component under matched conditions. Release the evidence and reproduction commands.
 
-**Status:** component selection. The [Lean 4 foundation](apaper/theory/README.md) covers transcript matching and signed-basis phase-oracle correctness. Component benchmarks are pending.
+**Status:** component selection. The [existing Lean library](apaper/theory/README.md) covers transcript matching and signed-basis phase-oracle correctness. The first paper's proof target and component benchmarks are pending.
 
 The companion project, [Quantum Symmetric Distinguishers](https://github.com/isomoes/quantum-symmetric-distinguishers), studies structural distinguishers and the assumptions needed to turn them into attacks.
 

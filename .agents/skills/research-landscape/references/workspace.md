@@ -85,6 +85,7 @@ When preparing a manuscript handoff or checking a draft, create `evidence/YYYY-M
 
 - **Author-reported:** Paper ID, exact source version, and section/table/theorem; state material conditions.
 - **Derived here:** Versioned local derivation and exact passage, including its assumptions. Cite any paper inputs separately.
+- **Formally verified here:** Identify the key step of the original contribution, the checked Lean declaration, its hypotheses and conclusion, the pinned source, and the successful check command. State any unverified premises or implementation links separately. Follow the [project verification policy](../../../../docs/research-plan.md#formal-verification-scope).
 - **Reproduced here:** Actual result artifact, run/record locator, and code revision; a plan or inspected code does not qualify.
 - **Open:** Identify the missing evidence; use only as a question or hypothesis.
 

@@ -6,8 +6,10 @@ For a standalone component, omit the cipher, transcript, and search fields and a
 
 ## Theory model (only for a model-driven question; otherwise omit)
 
-- Concrete question → abstract statement:
-- Theory note or declaration and locator; assumptions, scope, and excluded effects:
+- Concrete question → abstract statement (theory note and locator, if available):
+- Established results used (source, locator, applicable hypotheses); assumptions and excluded effects:
+- New mathematical step and written argument, if any (claim and locator):
+- [Formal evidence](../theory/README.md#proof-evidence), if used: exact Lean declaration, revision, check command/result, hypotheses and remaining obligations:
 - Small instance or boundary case; what is proved versus predicted:
 - Model input → test input; invariant → validity check; observable → output field:
 - Competing prediction or counterexample the measurement could distinguish:
@@ -45,6 +47,8 @@ For a standalone component, omit the cipher, transcript, and search fields and a
 | Reproduction and verification commands, including working directory | Pending |
 
 ## Correctness evidence
+
+If citing a model theorem, state how the implementation corresponds to the model and what is checked independently. Limit any claim of formal verification to the checked statement.
 
 Record known-answer checks, exhaustive component checks, phase-sensitive checks on small instances, and workspace cleanup. State what is simulated, symbolically checked, or justified mathematically.
 

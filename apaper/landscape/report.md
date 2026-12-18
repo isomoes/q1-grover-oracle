@@ -14,6 +14,49 @@
 
 近期窗口为 2024-12-18 至 2026-12-18，P36 另行追溯。aPaper 的 IACR 检索命中 P05、P06、P22，却漏掉原站可查的 P37；补查 IACR、arXiv 与 APS。这里用代表作判断研究范围，未统计论文密度、复现资源或建立同条件排名。
 
+## 2026-12-18：电路表示与正确性验证
+
+**已采纳的验证范围**：[形式化验证支撑核心创新](../synthesis/formal-verification-2026-12-18.md)。下列工具是可选的实现途径；项目只为支撑核心结论所需的关键推理安排 Lean 证明。
+
+**建议（供讨论）**：沿用[工程选型](../code/README.md)。给组件声明输入、输出和辅助位条件；在当前固定线路的门集内，保存一份有序门列表，按需生成依赖图、Lean 项和仿真电路。
+**依据**：[现有 Lean 定义](../theory/Q1Grover/Circuit.lean)已对同一门列表定义执行与计数。P32 给出了组合接口的先例，P30 展示了如何对小型中间表示证明性质。
+**待核实**：导出时能否保留线序、门序和相位约定；共享来源本身无法证明导出器正确。
+**复议条件**：引入中途测量或经典分支时，需明确可观察的经典结果及相应量子输出，重审当前的带符号基态语义（参见 P35）。
+
+### 哪些做法常见，能保证什么？
+
+| 问题 | 代表做法与依据 | 适用边界 |
+|---|---|---|
+| 如何表示电路？ | P33 §8.3 指出 Qiskit、OpenQASM 在测试和分析中广泛采用。[Qiskit 的编译流程](https://quantum.cloud.ibm.com/docs/en/api/qiskit/transpiler)从 `QuantumCircuit` 转成 `DAGCircuit`；P32 §II.1 用有类型的寄存器连接组件。 | 门列表用于重放，依赖图用于分析，OpenQASM 用于交换。流行程度不能决定某一表示是否满足证明需求。 |
+| 如何发现错误？ | P34 §8.2.1 的 59 项量子软件测试实证研究中，48 项用过理想模拟器。小电路可直接检查复振幅。 | 这个比例描述测试后端；不能据此估算某个 SDK 的使用率。有限输入测试的结论限于所测样例。 |
+| 两个实现是否等价？ | P31 和 [MQT QCEC 文档](https://mqt.readthedocs.io/projects/qcec/stable/equivalence_checking.html)介绍决策图、ZX 演算等方法。 | 先对齐输入子空间、输出线序和相位要求。该工具的 ZX 化简可能无结论；[测量分布等价](https://mqt.readthedocs.io/projects/qcec/stable/partial_equivalence.html)允许遗漏相对相位。 |
+| 实现是否满足规格？ | P30 在证明器中定义电路语义；P35 讨论有经典变量和测量结果的程序逻辑。 | 定理覆盖所定义的语义和前提。两份电路即使等价，也可能共享同一个规格错误。 |
+
+**四比特例子**：[AND 测试](../theory/Q1GroverTest/Circuit.lean)的两条辅助线以 `00` 开始并恢复为 `00`。数据位按 `00, 01, 10, 11` 排列时，期望的符号为 `+, +, +, −`。只比较计算基测量分布会漏掉最后的负号。对每个基态单独调用允许忽略全局相位的 [Statevector.equiv](https://quantum.cloud.ibm.com/docs/en/api/qiskit/qiskit.quantum_info.Statevector#equiv) 也会漏掉它。可用叠加输入检查相对相位；若要核对整个合法输入空间，应将四列振幅放在一起比较，并按规格同时检查辅助线。当前 Lean 定理固定了绝对符号；若另行允许全局相位，所有列也只能共用一个相位因子。
+
+### 方法补充 R06
+
+```mermaid
+flowchart LR
+  P30["P30 · 2021 · SQIR / VOQC · 证明先例"] -.- P35["P35 · 2026 · QEDIA · 预印本"]
+  P31["P31 · 2022 · ZX 等价检查"] -.- P33["P33 · 2024 · 测试综述 · 预印本"]
+  P33 -. "比较范围" .-> P34["P34 · 2026 · 测试实证综述"]
+  P32["P32 · 2024 · Qualtran · 组件表示预印本"]
+```
+
+无箭头虚线为主题关联，未确认继承关系。带箭头虚线表示 P34 §11 明确比较了综述范围。P32 单列为表示方法。下表为这次定向核查的来源；原核心图范围不变。
+
+| ID、作者与版本 | 核查位置与作用 |
+|---|---|
+| P30 Hietala 等，[A Verified Optimizer for Quantum Circuits](https://arxiv.org/html/1912.02250v3)，2019 首稿、2020 v3、POPL 2021 | §1 选段：SQIR 的酉语义与密度矩阵语义。 |
+| P31 Peham、Burgholzer、Wille，[Equivalence Checking of Quantum Circuits With the ZX-Calculus](https://arxiv.org/abs/2208.12820v1)，IEEE JETCAS 2022 | 摘要：比较 ZX、路径和与决策图，指出其 ZX 方法涉及辅助位时的局限。 |
+| P32 Harrigan 等，[Expressing and Analyzing Quantum Algorithms with Qualtran](https://arxiv.org/html/2409.04643v1#S2.SS1)，2024-09-06 预印本 | §II.1–2 选段：寄存器接口、计算图与调用图。 |
+| P33 Paltenghi、Pradel，[A Survey on Testing and Analysis of Quantum Software](https://arxiv.org/html/2410.00650v1#S8.SS3)，2024-10-01 预印本 | §§4.3、5.1、8.3 选段：测试、证明与平台采用情况。 |
+| P34 Li 等，[A Methodological Analysis of Empirical Studies in Quantum Software Testing](https://arxiv.org/html/2601.08367v2#S8.SS2.SSS1)，2026-04-13 v2、[TOSEM 2026](https://doi.org/10.1145/3819590) | §§8.2、11 选段：测试后端的样本统计与综述范围。 |
+| P35 Ren 等，[QEDIA: Quantum Program Verification in Lean](https://arxiv.org/html/2610.17708v2#S4.SS2)，2026-10-13 首稿、12-06 v2 预印本 | §§3.2、4.2、4.4 选段：记录测量结果的执行路径与程序逻辑。 |
+
+检索截止 2026-12-18，近期窗口 2024-12-18 至 2026-12-18，另追溯早期方法。aPaper 接口不可用，改查 arXiv、Crossref、OpenAlex 和官方文档。P35 是本表最近修订的预印本。本次没有运行外部验证器，也没有同条件的工具排名或全行业份额数据。
+
 ## 2026-11-23：R04 × R05 的第一个数学问题
 
 [选题推导与判别实验](../synthesis/algebra-aware-cleanup-2026-11-23.md)：固定 AES 组件，考察两条数据链共享轮密钥时，能否从仍存活的线性组合便宜地清零或重建中间字，并在给定宽度下缩短完整迭代。P02 §3.2.2 已有按需 XOR 重建；P03 修正版 §6.1/Fig. 8 已有双分支基线。
