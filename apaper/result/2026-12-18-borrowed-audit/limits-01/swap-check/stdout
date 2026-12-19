@@ -1,0 +1,22 @@
+Four snapshots checked; only controls changed between the two scripts
+Deletion snapshots checked: solver, archived runner, search and graph loop unchanged
+Four entry points: 192 local modules in closure and clean build
+27 public deletion theorems guarded; 415 total: [363, 19, 19, 14]
+22 and 23 rows identical to replays; 22 shared rows identical
+874 permutations with depth counts [7, 113, 754]; 1079 split cases; 23120921 prefixes, 6660415 joins
+46234 labeled and 205 cycle-type examples; 11505851 inputs
+Two runs and two independent replays; 20 outputs per run, shared rows identical
+34 invalid inputs and 4 isolated conflicts; square/triangle/pair: 6/6/unreachable
+permutations: 120
+words: 58781387
+inputs: 3727950367
+minimal: 145907
+unique: 52533537
+choices: 73564887
+All seven prior matrix counts matched; 174 stripping identities
+scanned: 9782677
+hits: 44305
+subsets: 8632165
+correct_subsets: 397765
+static {'queries': 98698, 'yes': 11127, 'cost': 21943, 'minimal': 435226}
+temporal {'queries': 1051648, 'yes': 489298, 'cost': 11379568, 'minimal': 6561280}

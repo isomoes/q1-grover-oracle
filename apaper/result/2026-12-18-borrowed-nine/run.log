@@ -1,0 +1,21 @@
+outer 1 1 1
+after wire 0 1
+solution L U V R P Q () () () () [] []
+solution L U V R P Q () () () () [(0, 0, '+')] [(0, 0, '+')]
+solution L U V R P Q () () () () [(0, 0, '-')] [(0, 0, '-')]
+internal quadruples 1 solutions 3
+truth table 9 512 [3, 3, 3, 3, 3] OK
+truth table 12 4096 [6, 6, 6, 6] OK
+outer 9 26785 717436225
+after wire 0 30164544
+after wire 1 1517352
+after wire 2 95295
+after wire 3 8949
+after wire 4 1100
+after wire 5 189
+after wire 6 78
+after wire 7 17
+after wire 8 1
+solution L U V R P Q ((3, 7), (4, 8), (5, 6)) ((0, 6), (1, 7), (2, 8)) ((8, 3), (6, 4), (7, 5)) ((6, 0), (7, 1), (8, 2)) [(0, 3, '+'), (1, 4, '+'), (2, 5, '+')] [(3, 0, '-'), (4, 1, '-'), (5, 2, '-')]
+internal quadruples 64 solutions 1
+exceptions 0 criterion True

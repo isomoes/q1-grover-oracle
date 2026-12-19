@@ -1,0 +1,7 @@
+{"d": 1, "cases": 1, "matrices": 2, "words": 1, "frontiers": 1, "below": 0, "max_gap": 0, "max_error": 0.0}
+{"d": 2, "cases": 3, "matrices": 8, "words": 5, "frontiers": 3, "below": 0, "max_gap": 0, "max_error": 0.0}
+{"d": 3, "cases": 9, "matrices": 64, "words": 25, "frontiers": 9, "below": 0, "max_gap": 0, "max_error": 0.0}
+{"d": 4, "cases": 27, "matrices": 1024, "words": 105, "frontiers": 27, "below": 2, "max_gap": 1, "max_error": 0.0}
+{"d": 5, "cases": 81, "matrices": 32768, "words": 405, "frontiers": 81, "below": 14, "max_gap": 2, "max_error": 0.0}
+{"d": 6, "cases": 243, "matrices": 2097152, "words": 1485, "frontiers": 0, "below": 67, "max_gap": 3, "max_error": 0.0}
+{"compact": 364, "budgets": 271205, "prices": 22143}

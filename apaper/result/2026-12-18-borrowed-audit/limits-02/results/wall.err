@@ -1,0 +1,1 @@
+limited: limits must be 1..10800 seconds, 128..8192 MiB

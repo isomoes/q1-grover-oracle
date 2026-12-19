@@ -1,1 +1,6 @@
 /.lake/
+*.olean
+*.olean.*
+*.ilean
+*.ir
+*.trace

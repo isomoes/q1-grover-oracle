@@ -1,0 +1,42 @@
+{
+  "python": "3.12.3 (main, Nov  6 2024, 18:32:19) [GCC 13.2.0]",
+  "revision": "19764c33fc408c009acd6d61750d634164249dce",
+  "sources": {
+    "check.py": "01c58a8c3267bf161adc444c63f9a42997c85f8360f2606b660faf13d703b29e",
+    "run.py": "08cd3b42a48f08f95f7621daf59850bce64c354338a8aa5860e6a292420c0cf5",
+    "protocol.md": "7b262bb6d79b9c6b28f6bb15b7e6022b8398b86e3942e141da05041b8826c234",
+    "search.py": "15f021cf6cd6dc7058798a59796a6030320176a0e89d71a362d2dd0407dac0b9",
+    "width.py": "3e5623c3100ff87686351beff6df89cbf094b785ec75cd2d41edcb40c02681c4",
+    "control.json": "6b7ae5d2cf707b2b77adea32fbdc3483f0b89849b1cc61f393b0a85e8c9572c6",
+    "solve.py": "303c83b00b4c43f2d288ae8a509978ae9bf853c87f7b1f3f597aaf4302967890",
+    "cut.cpp": "0f3c41b1f06534591c4cec9221b2930356d9e642586feac814fd678b3bffb7e2"
+  },
+  "steps": [
+    {
+      "cmd": [
+        "timeout",
+        "2689",
+        "../compiler/ziglang/zig",
+        "cc",
+        "-std=c++17",
+        "-O3",
+        "cut.cpp",
+        "-o",
+        "cut"
+      ],
+      "exit": 0,
+      "elapsed": 8.21545380000316
+    },
+    {
+      "cmd": [
+        "timeout",
+        "2681",
+        "python3",
+        "-B",
+        "check.py"
+      ],
+      "exit": 0,
+      "elapsed": 122.79247000600299
+    }
+  ]
+}

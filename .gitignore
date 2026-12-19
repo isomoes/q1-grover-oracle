@@ -1,10 +1,27 @@
 # Local environments and generated caches
 .venv/
+/env/
+venv/
 __pycache__/
 *.py[cod]
 .pytest_cache/
+.cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
 .ipynb_checkpoints/
 .DS_Store
+*~
+*.swp
+
+# Local builds of the experiment helpers
+.zig-cache/
+zig-out/
+/apaper/code/**/build/
+/apaper/code/**/*.o
+/apaper/code/**/a.out
 
 # Local credentials
 .env
@@ -14,7 +31,19 @@ __pycache__/
 # Downloaded papers and temporary scratch work
 /local-pdf/
 /tmp/
+/artifacts/
+/scratch/
 
-# Generated research intermediates (keep reading notes and sources tracked)
+# Unpublished runs and scratch files. Dated records in apaper/result/ include
+# logs, exit codes, raw data and source snapshots used by the audit scripts.
 /apaper/papers/*/work/
 /apaper/landscape/work/
+/apaper/code/**/work/
+/apaper/result/**/work/
+/apaper/result/**/tmp/
+/*.log
+/*.jsonl
+/*.tar.gz
+/apaper/code/**/*.log
+/apaper/code/**/*.jsonl
+/apaper/code/**/*.tar.gz

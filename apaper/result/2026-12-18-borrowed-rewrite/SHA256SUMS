@@ -1,0 +1,9 @@
+cb7d6dcc9bffd719d7a6078a297d8850c57163116f9d9c2bd0350fb1ea8a67b3  apaper/code/borrowed_depth/normalize.py
+49efd5639c2a68bad0f73070841035832a6ca4dd83c75c7d93ff8c9ef5cc9c30  apaper/code/borrowed_depth/check_normalize.py
+f777c8a3930c9825ed9e1e18c510f5e3eff728a5d7224327958c8716324a5976  apaper/result/2026-12-18-borrowed-depth/census.jsonl
+7e004a6f9caaa5093ca6deddf2cb399fb573c75d200fed491f5266b4387ab22e  apaper/result/2026-12-18-borrowed-rewrite/attempt-01/README.md
+49efd5639c2a68bad0f73070841035832a6ca4dd83c75c7d93ff8c9ef5cc9c30  apaper/result/2026-12-18-borrowed-rewrite/attempt-01/check_normalize.py
+9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  apaper/result/2026-12-18-borrowed-rewrite/attempt-01/exit
+cb7d6dcc9bffd719d7a6078a297d8850c57163116f9d9c2bd0350fb1ea8a67b3  apaper/result/2026-12-18-borrowed-rewrite/attempt-01/normalize.py
+5facf774d54b21a620e3188a5f1a96682ff87b4798a0a3e7dd0c47a6c70d09d2  apaper/result/2026-12-18-borrowed-rewrite/attempt-01/rewrite.jsonl
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  apaper/result/2026-12-18-borrowed-rewrite/attempt-01/stderr

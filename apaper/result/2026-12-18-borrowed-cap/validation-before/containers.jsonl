@@ -1,0 +1,1 @@
+{"valid":8,"outcomes":{"FakeList":["accepted","RuntimeError","ValueError"],"FakeTuple":["accepted","RuntimeError","ValueError"]}}

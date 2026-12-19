@@ -1,0 +1,8 @@
+/tmp/opencode/cnot-omit.SZiNConC/BorrowedProfile12.lean:54:24: error: Application type mismatch: The argument
+  h
+has type
+  (List.drop 8 front).all valid = true
+but is expected to have type
+  (List.drop (0 + 4) front).all valid = true
+in the application
+  attach b000 h

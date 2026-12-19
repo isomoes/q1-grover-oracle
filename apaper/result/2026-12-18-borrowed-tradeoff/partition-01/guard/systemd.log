@@ -1,0 +1,7 @@
+Running as unit: q1-cnot-limited.service; invocation ID: f4317f0fc3b144a99e64a918540b45a8
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 46ms
+CPU time consumed: 46ms
+Memory peak: 512.0K
+Memory swap peak: 0B

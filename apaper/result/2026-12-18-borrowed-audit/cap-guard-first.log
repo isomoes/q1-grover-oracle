@@ -1,0 +1,20 @@
+✔ [830/840] Built Q1Grover.BorrowedShortPadding (2.5s)
+✔ [831/840] Built Q1GroverTest.BorrowedShortPadding (2.0s)
+✔ [832/840] Built Q1Grover.BorrowedFirstStep (2.3s)
+✔ [833/840] Built Q1GroverTest.BorrowedFirstStep (1.7s)
+✔ [834/840] Built Q1Grover.BorrowedPair9 (260s)
+✔ [835/840] Built Q1GroverTest.BorrowedPair9 (1.7s)
+✔ [836/840] Built Q1Grover.BorrowedSecondStep (2.2s)
+✔ [837/840] Built Q1GroverTest.BorrowedSecondStep (1.8s)
+✔ [838/840] Built Q1Grover.BorrowedCap (3.0s)
+✖ [839/840] Building Q1GroverTest.BorrowedCap (1.8s)
+trace: .> LEAN_PATH=/root/q1-grover-oracle/apaper/theory/.lake/packages/Cli/.lake/build/lib/lean:/root/q1-grover-oracle/apaper/theory/.lake/packages/batteries/.lake/build/lib/lean:/root/q1-grover-oracle/apaper/theory/.lake/packages/Qq/.lake/build/lib/lean:/root/q1-grover-oracle/apaper/theory/.lake/packages/aesop/.lake/build/lib/lean:/root/q1-grover-oracle/apaper/theory/.lake/packages/proofwidgets/.lake/build/lib/lean:/root/q1-grover-oracle/apaper/theory/.lake/packages/importGraph/.lake/build/lib/lean:/root/q1-grover-oracle/apaper/theory/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/root/q1-grover-oracle/apaper/theory/.lake/packages/plausible/.lake/build/lib/lean:/root/q1-grover-oracle/apaper/theory/.lake/packages/mathlib/.lake/build/lib/lean:/root/q1-grover-oracle/apaper/theory/.lake/build/lib/lean /root/.elan/toolchains/leanprover--lean4---v4.31.0/bin/lean /root/q1-grover-oracle/apaper/theory/Q1GroverTest/BorrowedCap.lean -o /root/q1-grover-oracle/apaper/theory/.lake/build/lib/lean/Q1GroverTest/BorrowedCap.olean -i /root/q1-grover-oracle/apaper/theory/.lake/build/lib/lean/Q1GroverTest/BorrowedCap.ilean -c /root/q1-grover-oracle/apaper/theory/.lake/build/ir/Q1GroverTest/BorrowedCap.c --setup /root/q1-grover-oracle/apaper/theory/.lake/build/ir/Q1GroverTest/BorrowedCap.setup.json --json
+info: Q1GroverTest/BorrowedCap.lean:12:0: 'Q1Grover.Borrowed.capWidth_le' depends on axioms: [propext, Quot.sound]
+error: Q1GroverTest/BorrowedCap.lean:11:0: ❌️ Docstring on `#guard_msgs` does not match generated message:
+
+- info: 'Q1Grover.Borrowed.capWidth_le' depends on axioms: [propext, Classical.choice, Quot.sound]
++ info: 'Q1Grover.Borrowed.capWidth_le' depends on axioms: [propext, Quot.sound]
+error: Lean exited with code 1
+Some required targets logged failures:
+- Q1GroverTest.BorrowedCap
+error: build failed

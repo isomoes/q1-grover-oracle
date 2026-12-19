@@ -1,0 +1,13 @@
+Snapshot match: 154 Lean modules, 36 replay sources, 7 generated certificates
+Q1GroverTest.Borrowed: 154 local modules in closure and clean build
+297 distinct guarded declarations
+  274 depends on axioms: [propext, Classical.choice, Quot.sound]
+  7 depends on axioms: [propext, Quot.sound]
+  10 depends on axioms: [propext]
+  6 does not depend on any axioms
+replay-01: 32 identical, 5 certificates, 4 expected failures
+replay-02: 51 identical, 7 certificates, 4 expected failures
+replay-03: 52 identical, 7 certificates, 4 expected failures
+Four failure logs and six lines from the timed-out search match
+Recorded trace and container controls: failure before, pass after
+Five-wire follow-up: 30 of 256 shapes, 7200 schedules, 6720 maps

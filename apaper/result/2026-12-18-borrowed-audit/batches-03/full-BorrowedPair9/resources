@@ -1,0 +1,7 @@
+mem_available_KiB=63258984 reserve_KiB=32913904
+memory.max=4294967296
+memory.high=3221225472
+memory.swap.max=0
+cpu.max=100000 100000
+pids.max=128
+started=2026-12-18T23:55:56Z

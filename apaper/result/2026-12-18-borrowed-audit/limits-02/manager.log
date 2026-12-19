@@ -1,0 +1,299 @@
+Running as unit: q1-cnot-limited.service; invocation ID: e2dd06da075846b2b4a136a4ed03ced3
+Finished with result: exit-code
+Main processes terminated with: code=exited/status=19
+Service runtime: 38ms
+CPU time consumed: 38ms
+Memory peak: 512.0K
+Memory swap peak: 0B
+mem_available_KiB=63473356 reserve_KiB=32913904
+memory.max=268435456
+memory.high=201326592
+memory.swap.max=0
+cpu.max=100000 100000
+pids.max=128
+started=2026-12-18T21:44:52Z
+finished=2026-12-18T21:44:52Z
+memory.peak=1826816
+low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+command_exit=19
+Running as unit: q1-cnot-limited.service; invocation ID: 200e08858acc4af1bcdefbe836cb05fc
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 3.933s
+CPU time consumed: 3.934s
+Memory peak: 1.0M
+Memory swap peak: 0B
+mem_available_KiB=63454232 reserve_KiB=32913904
+memory.max=536870912
+memory.high=402653184
+memory.swap.max=0
+cpu.max=100000 100000
+pids.max=128
+started=2026-12-18T21:44:52Z
+finished=2026-12-18T21:44:56Z
+memory.peak=11771904
+low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+command_exit=0
+Running as unit: q1-cnot-limited.service; invocation ID: 74c36e017c5e4213b874d7cd5da4aa40
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 182ms
+CPU time consumed: 183ms
+Memory peak: 1.0M
+Memory swap peak: 0B
+mem_available_KiB=63461652 reserve_KiB=32913904
+memory.max=536870912
+memory.high=402653184
+memory.swap.max=0
+cpu.max=100000 100000
+pids.max=128
+started=2026-12-18T21:44:56Z
+finished=2026-12-18T21:44:56Z
+memory.peak=8257536
+low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+command_exit=0
+Running as unit: q1-cnot-limited.service; invocation ID: 75ba2a3c30ce4a0e9bfb415751d9db7f
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 80ms
+CPU time consumed: 81ms
+Memory peak: 512.0K
+Memory swap peak: 0B
+mem_available_KiB=63453948 reserve_KiB=32913904
+memory.max=536870912
+memory.high=402653184
+memory.swap.max=0
+cpu.max=100000 100000
+pids.max=128
+started=2026-12-18T21:44:57Z
+finished=2026-12-18T21:44:57Z
+memory.peak=7094272
+low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+command_exit=0
+Running as unit: q1-cnot-limited.service; invocation ID: 3ff40893298c4834b010bd85a28d95f4
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 12.757s
+CPU time consumed: 12.758s
+Memory peak: 768.0K
+Memory swap peak: 0B
+mem_available_KiB=63445660 reserve_KiB=32913904
+memory.max=2147483648
+memory.high=1610612736
+memory.swap.max=0
+cpu.max=100000 100000
+pids.max=128
+started=2026-12-18T21:44:57Z
+finished=2026-12-18T21:45:09Z
+memory.peak=13639680
+low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+command_exit=0
+Running as unit: q1-cnot-limited.service; invocation ID: e4aa93d2bb2d402a9eec019c0edc3bc6
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 8.268s
+CPU time consumed: 8.268s
+Memory peak: 1.0M
+Memory swap peak: 0B
+mem_available_KiB=63487780 reserve_KiB=32913904
+memory.max=2147483648
+memory.high=1610612736
+memory.swap.max=0
+cpu.max=100000 100000
+pids.max=128
+started=2026-12-18T21:45:09Z
+finished=2026-12-18T21:45:18Z
+memory.peak=43520000
+low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+command_exit=0
+Running as unit: q1-cnot-limited.service; invocation ID: 90b84def47b945db9b9f03329d27633b
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 197ms
+CPU time consumed: 198ms
+Memory peak: 1.0M
+Memory swap peak: 0B
+mem_available_KiB=63476000 reserve_KiB=32913904
+memory.max=2147483648
+memory.high=1610612736
+memory.swap.max=0
+cpu.max=100000 100000
+pids.max=128
+started=2026-12-18T21:45:18Z
+finished=2026-12-18T21:45:18Z
+memory.peak=13467648
+low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+command_exit=0
+Running as unit: q1-cnot-limited.service; invocation ID: 7598e0f4004f4a7283077aad189f9bc8
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 44.218s
+CPU time consumed: 44.216s
+Memory peak: 768.0K
+Memory swap peak: 0B
+mem_available_KiB=63461820 reserve_KiB=32913904
+memory.max=2147483648
+memory.high=1610612736
+memory.swap.max=0
+cpu.max=100000 100000
+pids.max=128
+started=2026-12-18T21:45:18Z
+finished=2026-12-18T21:46:02Z
+memory.peak=20291584
+low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+command_exit=0
+Running as unit: q1-cnot-limited.service; invocation ID: b4e9d8e42c8d4d6bbd6c3f8da22aa583
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 25.491s
+CPU time consumed: 25.490s
+Memory peak: 1.0M
+Memory swap peak: 0B
+mem_available_KiB=63470872 reserve_KiB=32913904
+memory.max=1073741824
+memory.high=805306368
+memory.swap.max=0
+cpu.max=100000 100000
+pids.max=128
+started=2026-12-18T21:46:02Z
+finished=2026-12-18T21:46:28Z
+memory.peak=44253184
+low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+command_exit=0
+Running as unit: q1-cnot-limited.service; invocation ID: 9a46b11bb49446d787223a29f318997c
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 85ms
+CPU time consumed: 86ms
+Memory peak: 1.0M
+Memory swap peak: 0B
+mem_available_KiB=63494216 reserve_KiB=32913904
+memory.max=536870912
+memory.high=402653184
+memory.swap.max=0
+cpu.max=100000 100000
+pids.max=128
+started=2026-12-18T21:46:28Z
+finished=2026-12-18T21:46:28Z
+memory.peak=7331840
+low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+command_exit=0
+Running as unit: q1-cnot-limited.service; invocation ID: cb168b848cb54642ab17327f7a3f6875
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 4.401s
+CPU time consumed: 4.401s
+Memory peak: 1.0M
+Memory swap peak: 0B
+mem_available_KiB=63484444 reserve_KiB=32913904
+memory.max=536870912
+memory.high=402653184
+memory.swap.max=0
+cpu.max=100000 100000
+pids.max=128
+started=2026-12-18T21:46:28Z
+finished=2026-12-18T21:46:32Z
+memory.peak=71507968
+low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+command_exit=0
+Running as unit: q1-cnot-limited.service; invocation ID: 45f83cac3b2c43009d128d8de54e1e34
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 325ms
+CPU time consumed: 323ms
+Memory peak: 1.0M
+Memory swap peak: 0B
+mem_available_KiB=63458648 reserve_KiB=32913904
+memory.max=536870912
+memory.high=402653184
+memory.swap.max=0
+cpu.max=100000 100000
+pids.max=128
+started=2026-12-18T21:46:32Z
+finished=2026-12-18T21:46:33Z
+memory.peak=12603392
+low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+command_exit=0
+Running as unit: q1-cnot-limited.service; invocation ID: 2b65a018e336420a9ed4361f6cda3a9f
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 518ms
+CPU time consumed: 519ms
+Memory peak: 1.0M
+Memory swap peak: 0B
+mem_available_KiB=63443320 reserve_KiB=32913904
+memory.max=536870912
+memory.high=402653184
+memory.swap.max=0
+cpu.max=100000 100000
+pids.max=128
+started=2026-12-18T21:46:33Z
+finished=2026-12-18T21:46:33Z
+memory.peak=17969152
+low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+command_exit=0

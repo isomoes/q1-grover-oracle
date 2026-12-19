@@ -1,0 +1,1 @@
+180 512 env PYTHONPATH=apaper/code/borrowed_depth python3 -B apaper/code/borrowed_depth/tradeoff/coupled.py 

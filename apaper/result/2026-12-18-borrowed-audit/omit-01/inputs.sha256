@@ -1,0 +1,7 @@
+5a7c13363c284f0d68713283ad849c8ed5406b580115d61b294712405b66868c  apaper/result/2026-12-18-borrowed-audit/omit-01/source.tar.gz
+3adf8839fb360c54808816d418a3f1f65724b713604b4989e4f54dadee0371c4  apaper/result/2026-12-18-borrowed-audit/omit-01/revision
+228e379266495b39c3c602fa4c76f3ed840ed351e464a3d894334944de01323e  apaper/result/2026-12-18-borrowed-audit/omit-protocol.md
+a359c7526044b1a7e257c9524cd4ce71cf8ec65ab2552a66a7cfe8596c816356  apaper/code/borrowed_depth/verification/limited.sh
+f570b6a910f8300409ad678fd207d73cada517e2e46251187530b50f308965e2  apaper/code/borrowed_depth/verification/sentry.py
+b33a5a0e58c283c662b950af4e770ff0de11e647f3cd66769a736a51b9041809  apaper/code/borrowed_depth/verification/batches.py
+19fba964d97d6590ce859cf8f2f0e11da2502e5d93e49e1938b72be169d6d55d  apaper/code/borrowed_depth/verification/omit.py

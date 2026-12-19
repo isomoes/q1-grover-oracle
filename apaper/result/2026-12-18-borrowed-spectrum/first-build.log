@@ -1,0 +1,8 @@
+✔ [721/722] Built Q1Grover.BorrowedProfile9Two (19s)
+ℹ [722/722] Built Q1GroverTest.BorrowedProfile9Two (1.7s)
+info: Q1GroverTest/BorrowedProfile9Two.lean:5:0: 'Q1Grover.Borrowed.Profile9Two.filter_ok' depends on axioms: [propext, Quot.sound]
+info: Q1GroverTest/BorrowedProfile9Two.lean:6:0: 'Q1Grover.Borrowed.Profile9Two.outer_ok' depends on axioms: [propext, Quot.sound]
+info: Q1GroverTest/BorrowedProfile9Two.lean:7:0: 'Q1Grover.Borrowed.Profile9Two.paths_ok' depends on axioms: [propext, Quot.sound]
+info: Q1GroverTest/BorrowedProfile9Two.lean:8:0: 'Q1Grover.Borrowed.Profile9Two.verified' depends on axioms: [propext, Quot.sound]
+info: Q1GroverTest/BorrowedProfile9Two.lean:9:0: 'Q1Grover.Borrowed.Profile9Two.block' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (722 jobs).

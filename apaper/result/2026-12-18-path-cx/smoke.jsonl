@@ -1,0 +1,18 @@
+{"controls": {"wrong_data": 0.3535533905932737, "wrong_phase": 0.7071067811865474}}
+{"d": 1, "matrices": 2, "diameter": 1}
+{"labels":"","predicted":1,"bfs":1,"witness":[0],"local_bound":1,"words":{"E0":[0]},"profiles":[[1]],"search_profiles":[[1]],"max_error":0.0}
+{"d": 2, "matrices": 8, "diameter": 4}
+{"labels":"Z","predicted":3,"bfs":3,"witness":[0,1,0],"local_bound":3,"words":{"V1":[0,1,0,1],"E1":[0,1,0]},"profiles":[[2,1]],"search_profiles":[[2,1]],"max_error":0.0}
+{"labels":"P","predicted":3,"bfs":3,"witness":[1,0,1],"local_bound":3,"words":{"E0":[1,0,1],"V1":[0,1,0,1]},"profiles":[[1,2]],"search_profiles":[[1,2]],"max_error":0.0}
+{"labels":"D","predicted":4,"bfs":4,"witness":[1,0,1,0],"local_bound":4,"words":{"V1":[0,1,0,1]},"profiles":[[2,2]],"search_profiles":[[2,2]],"max_error":0.0}
+{"d": 3, "matrices": 64, "diameter": 8}
+{"labels":"ZZ","predicted":5,"bfs":5,"witness":[0,1,2,1,0],"local_bound":5,"words":{"V1":[0,1,2,1,0,1,2,1],"V2":[0,1,2,1,0,2],"E2":[0,1,2,1,0]},"profiles":[[2,2,1]],"search_profiles":[[2,2,1]],"max_error":0.0}
+{"labels":"ZP","predicted":5,"bfs":5,"witness":[2,0,1,2,0],"local_bound":5,"words":{"V1":[0,2,1,0,1,2],"E1":[0,2,1,0,2],"V2":[0,1,2,1,0,2]},"profiles":[[2,1,2]],"search_profiles":[[2,1,2]],"max_error":0.0}
+{"labels":"ZD","predicted":6,"bfs":6,"witness":[2,0,1,2,1,0],"local_bound":6,"words":{"V1":[0,1,2,1,0,1,2,1],"V2":[0,1,2,1,0,2]},"profiles":[[2,2,2]],"search_profiles":[[2,2,2]],"max_error":0.0}
+{"labels":"PZ","predicted":7,"bfs":7,"witness":[1,0,1,2,1,0,1],"local_bound":7,"words":{"E0":[1,2,1,0,1,2,1],"V1":[0,1,2,1,0,1,2,1],"V2":[1,0,1,2,1,0,1,2],"E2":[1,0,1,2,1,0,1]},"profiles":[[1,4,2],[2,4,1]],"search_profiles":[[1,4,2],[2,4,1]],"max_error":0.0}
+{"labels":"PP","predicted":5,"bfs":5,"witness":[2,1,0,1,2],"local_bound":5,"words":{"E0":[2,1,0,1,2],"V1":[0,2,1,0,1,2],"V2":[1,0,1,2,1,0,1,2]},"profiles":[[1,2,2]],"search_profiles":[[1,2,2]],"max_error":0.0}
+{"labels":"PD","predicted":7,"bfs":7,"witness":[1,2,1,0,1,2,1],"local_bound":7,"words":{"E0":[1,2,1,0,1,2,1],"V1":[0,1,2,1,0,1,2,1],"V2":[1,0,1,2,1,0,1,2]},"profiles":[[1,4,2]],"search_profiles":[[1,4,2]],"max_error":0.0}
+{"labels":"DZ","predicted":7,"bfs":7,"witness":[1,0,1,2,1,0,1],"local_bound":7,"words":{"V1":[0,1,2,1,0,1,2,1],"V2":[1,0,1,2,1,0,1,2],"E2":[1,0,1,2,1,0,1]},"profiles":[[2,4,1]],"search_profiles":[[2,4,1]],"max_error":0.0}
+{"labels":"DP","predicted":6,"bfs":6,"witness":[2,1,0,1,2,0],"local_bound":6,"words":{"V1":[0,2,1,0,1,2],"V2":[1,0,1,2,1,0,1,2]},"profiles":[[2,2,2]],"search_profiles":[[2,2,2]],"max_error":0.0}
+{"labels":"DD","predicted":8,"bfs":8,"witness":[1,2,1,0,1,2,1,0],"local_bound":8,"words":{"V1":[0,1,2,1,0,1,2,1],"V2":[1,0,1,2,1,0,1,2]},"profiles":[[2,4,2]],"search_profiles":[[2,4,2]],"max_error":0.0}
+{"mode": "smoke", "cases": 13, "words": 31, "frontiers": 13}

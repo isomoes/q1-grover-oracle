@@ -1,0 +1,4 @@
+{"controls":"passed","swap_depth":3,"p47_counts":[81,4211,123781],"p47_data_depth":4}
+{"n":3,"layers":7,"two_layers":31,"tested":4,"distinct":4,"all_matched":true}
+{"n":4,"layers":25,"two_layers":391,"tested":32,"distinct":32,"all_matched":true}
+{"n":5,"layers":81,"two_layers":4211,"tested":162,"distinct":132,"index":161,"rows":[22,5,6,23,24],"data":[[[1,2],[3,4]],[[0,3],[2,4]],[[0,1]],[[2,1],[4,3]],[[3,0],[2,4]]],"borrowed":[[[1,2],[3,4],[0,5]],[[0,3],[2,4],[5,1]],[[2,1],[4,3],[0,5]],[[3,0],[2,4],[5,1]]],"suffixes":6561,"hits":0}

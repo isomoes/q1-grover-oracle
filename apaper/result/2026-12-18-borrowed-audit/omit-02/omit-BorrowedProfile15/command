@@ -1,0 +1,1 @@
+60 1024 python3 -EB ../code/borrowed_depth/verification/sentry.py lake env lean -j1 /tmp/opencode/cnot-omit.BiglX1nE/BorrowedProfile15.lean 

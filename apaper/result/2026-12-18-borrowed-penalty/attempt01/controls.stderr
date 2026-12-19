@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/root/q1-grover-oracle/apaper/result/2026-12-18-borrowed-penalty/attempt01/controls.py", line 108, in <module>
+    main()
+  File "/root/q1-grover-oracle/apaper/result/2026-12-18-borrowed-penalty/attempt01/controls.py", line 92, in main
+    assert zero and external
+           ^^^^^^^^^^^^^^^^^
+AssertionError

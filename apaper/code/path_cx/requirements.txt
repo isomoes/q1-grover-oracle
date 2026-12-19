@@ -1,0 +1,8 @@
+# CPython 3.12.3, Linux x86_64. Resolved by uv pip compile requirements.in
+dill==0.4.1
+numpy==2.5.5
+qiskit==2.6.2
+rustworkx==0.18.1
+scipy==1.18.1
+stevedore==5.10.0
+typing-extensions==4.16.0

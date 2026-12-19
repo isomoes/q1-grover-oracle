@@ -1,0 +1,9 @@
+workspace 控制通过，27 超时，5 提前停止，first 行数 1101
+replay 控制通过，27 超时，5 提前停止，first 行数 1539
+independent：五个固定目标 16 → 15，已重放全部最优表
+fourteen：15 → 14；nine_data：16 → 15，已核对扩展来源
+screen / extend：分片 18 首尾对合计 732，扩展 [1010, 6697, 4726, 49540]
+Register 两宽生成一致，构建日志成功；未运行 Lean 或公理检查
+Boundary8：50 份局部表，16 批，峰值 1091854336 B
+Boundary9：482 份局部表，62 批，峰值 1436479488 B
+boundary-01 仍为中断；仅确认 boundary-02 的两份新构建日志

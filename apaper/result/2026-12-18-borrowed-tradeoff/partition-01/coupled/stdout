@@ -1,0 +1,10 @@
+{"n":1,"masks":false,"total":1,"counts":[]}
+{"n":1,"masks":true,"total":1,"counts":[]}
+{"n":2,"masks":false,"total":8,"counts":[]}
+{"n":2,"masks":true,"total":8,"counts":[]}
+{"n":2,"masks":false,"total":9,"counts":[]}
+{"n":2,"masks":true,"total":9,"counts":[]}
+{"n":8,"masks":false,"total":1010,"counts":[[203,1010],[197,1010]]}
+{"n":8,"masks":true,"total":1010,"counts":[[185,723],[154,546],[146,545]]}
+{"n":9,"masks":false,"total":4726,"counts":[[278,4726],[271,4726],[269,4726]]}
+{"n":9,"masks":true,"total":4726,"counts":[[260,3263],[224,2674],[216,2672]]}

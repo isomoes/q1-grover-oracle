@@ -1,0 +1,7 @@
+10485474e51aadb266b837d5aa4aa845027af523c8995450de7e3bb6f42b0f8a  apaper/result/2026-12-18-borrowed-audit/batches-01/source.tar.gz
+3adf8839fb360c54808816d418a3f1f65724b713604b4989e4f54dadee0371c4  apaper/result/2026-12-18-borrowed-audit/batches-01/revision
+cc732bb7924f003f6f35cb24868ed503e665002aeca9f0f4e396911c9827b27d  apaper/result/2026-12-18-borrowed-audit/batches-protocol.md
+a359c7526044b1a7e257c9524cd4ce71cf8ec65ab2552a66a7cfe8596c816356  apaper/code/borrowed_depth/verification/limited.sh
+f570b6a910f8300409ad678fd207d73cada517e2e46251187530b50f308965e2  apaper/code/borrowed_depth/verification/sentry.py
+b33a5a0e58c283c662b950af4e770ff0de11e647f3cd66769a736a51b9041809  apaper/code/borrowed_depth/verification/batches.py
+eb87ffccd249cba804e9398f50b4c842be13e93435256739940352529b96502c  apaper/result/2026-12-18-borrowed-audit/lean-source.tar.gz

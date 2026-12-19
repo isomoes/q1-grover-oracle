@@ -1,0 +1,97 @@
+{
+  "command": "python3 -B apaper/code/borrowed_depth/direct_sum/run.py attempt-01",
+  "files": {
+    "primary/audit.py": "fba2956abb5f0389be85b37dacfb47ff9b7120ef97b7e5bb2694d330e71f2fc1",
+    "primary/census.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "primary/census.jsonl": "69b9497aafab8b5538fce56b23d9d322eecf1a052865cb934606f0645dc4897c",
+    "primary/check.py": "9814e1d338a098bf99421c31e2a48c406422a565715cb9a97ff80aeb432c5b6f",
+    "primary/controls.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "primary/controls.jsonl": "fd39b9d8d5f1f24152a3e3fa663de8a5c1e4b7d3c373a7b144ba0e3f6c1b9dde",
+    "primary/factor.py": "8bc4f863e9f2fc42da67f8018709e1465466cd50fdafc280241b0ecdbb6e029f",
+    "primary/run.py": "c744ec8af8895be95ab1dccca1bbbfad8cdde5b6ea7e1c648ab00b3ab8768286",
+    "primary/test_factor.py": "d93d5f1cfdec366c5f846cd15b0a34054977210760fc037917021352ad87ec24",
+    "protocol.md": "bbc73b05da8ac896581b10545152324095e568c72b0264c21b55e7559372772c",
+    "replay/audit.py": "fba2956abb5f0389be85b37dacfb47ff9b7120ef97b7e5bb2694d330e71f2fc1",
+    "replay/census.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "replay/census.jsonl": "69b9497aafab8b5538fce56b23d9d322eecf1a052865cb934606f0645dc4897c",
+    "replay/check.py": "9814e1d338a098bf99421c31e2a48c406422a565715cb9a97ff80aeb432c5b6f",
+    "replay/controls.err": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "replay/controls.jsonl": "fd39b9d8d5f1f24152a3e3fa663de8a5c1e4b7d3c373a7b144ba0e3f6c1b9dde",
+    "replay/factor.py": "8bc4f863e9f2fc42da67f8018709e1465466cd50fdafc280241b0ecdbb6e029f",
+    "replay/run.py": "c744ec8af8895be95ab1dccca1bbbfad8cdde5b6ea7e1c648ab00b3ab8768286",
+    "replay/test_factor.py": "d93d5f1cfdec366c5f846cd15b0a34054977210760fc037917021352ad87ec24"
+  },
+  "finished": 1797624325.0157268,
+  "inputs": {
+    "primary/audit.py": "fba2956abb5f0389be85b37dacfb47ff9b7120ef97b7e5bb2694d330e71f2fc1",
+    "primary/check.py": "9814e1d338a098bf99421c31e2a48c406422a565715cb9a97ff80aeb432c5b6f",
+    "primary/factor.py": "8bc4f863e9f2fc42da67f8018709e1465466cd50fdafc280241b0ecdbb6e029f",
+    "primary/run.py": "c744ec8af8895be95ab1dccca1bbbfad8cdde5b6ea7e1c648ab00b3ab8768286",
+    "primary/test_factor.py": "d93d5f1cfdec366c5f846cd15b0a34054977210760fc037917021352ad87ec24",
+    "protocol.md": "bbc73b05da8ac896581b10545152324095e568c72b0264c21b55e7559372772c",
+    "replay/audit.py": "fba2956abb5f0389be85b37dacfb47ff9b7120ef97b7e5bb2694d330e71f2fc1",
+    "replay/check.py": "9814e1d338a098bf99421c31e2a48c406422a565715cb9a97ff80aeb432c5b6f",
+    "replay/factor.py": "8bc4f863e9f2fc42da67f8018709e1465466cd50fdafc280241b0ecdbb6e029f",
+    "replay/run.py": "c744ec8af8895be95ab1dccca1bbbfad8cdde5b6ea7e1c648ab00b3ab8768286",
+    "replay/test_factor.py": "d93d5f1cfdec366c5f846cd15b0a34054977210760fc037917021352ad87ec24"
+  },
+  "jobs": [
+    {
+      "command": [
+        "/usr/bin/python3",
+        "-B",
+        "test_factor.py",
+        "controls"
+      ],
+      "cwd": "primary",
+      "elapsed": 0.1778845180015196,
+      "exit": 0,
+      "status": "passed",
+      "timeout": 30
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "-B",
+        "test_factor.py",
+        "census"
+      ],
+      "cwd": "primary",
+      "elapsed": 90.35498001299857,
+      "exit": 0,
+      "status": "passed",
+      "timeout": 180
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "-B",
+        "test_factor.py",
+        "controls"
+      ],
+      "cwd": "replay",
+      "elapsed": 0.2183156089959084,
+      "exit": 0,
+      "status": "passed",
+      "timeout": 30
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "-B",
+        "test_factor.py",
+        "census"
+      ],
+      "cwd": "replay",
+      "elapsed": 86.60593370699644,
+      "exit": 0,
+      "status": "passed",
+      "timeout": 180
+    }
+  ],
+  "platform": "Linux-6.8.0-49-generic-x86_64-with-glibc2.39",
+  "python": "3.12.3 (main, Nov  6 2024, 18:32:19) [GCC 13.2.0]",
+  "revision": "19764c33fc408c009acd6d61750d634164249dce",
+  "started": 1797624147.6413617,
+  "status": "passed"
+}

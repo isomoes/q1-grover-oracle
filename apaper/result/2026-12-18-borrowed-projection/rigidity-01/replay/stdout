@@ -1,0 +1,16 @@
+{"cancelled":4,"shortest":0,"swap_words":2}
+{"n":0,"tight":1,"total":1,"words":1}
+{"n":1,"tight":1,"total":1,"words":1}
+{"n":2,"nonempty_split":0,"split":1,"split_words":1,"tight":5,"total":6,"words":5}
+{"n":3,"nonempty_split":12,"split":13,"split_words":13,"tight":127,"total":168,"words":301}
+{"n":4,"nonempty_split":528,"split":529,"split_words":1345,"tight":7377,"total":20160,"words":51649}
+{"labels":[6,10,12],"mask":14,"n":8,"projected":[6,2,4,14,10,14,12,4]}
+{"labels":[12,38,42],"mask":174,"n":8,"projected":[38,34,36,46,42,14,12,164]}
+{"labels":[6,10,12,260],"mask":270,"n":9,"projected":[6,2,4,14,10,14,12,260,256]}
+{"labels":[12,38,42,292],"mask":302,"n":9,"projected":[38,34,36,46,42,14,12,292,256]}
+{"lower":11,"part":"09","upper":12}
+{"lower":11,"part":"18","upper":12}
+{"lower":11,"part":"21","upper":12}
+{"lower":11,"part":"23","upper":12}
+{"lower":11,"part":"25","upper":12}
+{"completed":true}

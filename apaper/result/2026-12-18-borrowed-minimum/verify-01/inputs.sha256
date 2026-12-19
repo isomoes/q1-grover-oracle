@@ -1,0 +1,9 @@
+eb87ffccd249cba804e9398f50b4c842be13e93435256739940352529b96502c  apaper/result/2026-12-18-borrowed-audit/lean-source.tar.gz
+f777c8a3930c9825ed9e1e18c510f5e3eff728a5d7224327958c8716324a5976  apaper/result/2026-12-18-borrowed-depth/census.jsonl
+74721142819661afb47b12ee0aa2c284754e6a566bab99b728bbad9ee3f54356  apaper/result/2026-12-18-borrowed-minimum/catalog-01/rows.jsonl
+7be3f1e253c83c6eaf296d7427a7a5f8c44c37ae9335fc3729ed9b711fed316e  apaper/result/2026-12-18-borrowed-minimum/filter-01/rows.jsonl
+b986dd5fa057b3878bee7f41d5392a53d5b922b16b5f9523d2711afe75138aed  apaper/result/2026-12-18-borrowed-minimum/independent-01/rows.jsonl
+3174d1d9eff2588b98fc0ed3a583701b6563c9706578141904c17928a6737d3b  apaper/result/2026-12-18-borrowed-minimum/local-01/rows.jsonl
+a778fe6f1cf2550ea8ef57688bc53fc6dc862516d3c9a43d9ae525c8b13603b2  apaper/result/2026-12-18-borrowed-minimum/projection-01/rows.jsonl
+c3c2a92efc37ab4036433e406ca81e7044738a528af915ecefc3eb914ac7e4d0  apaper/theory/Q1Grover/Minimum/CoverData.lean
+8683b0002fc9de83073f1f7ffa8a8ebaa0e6c63d0b50c87e5f905829797c1a23  apaper/result/2026-12-18-borrowed-minimum/verify-01/source.tar.gz

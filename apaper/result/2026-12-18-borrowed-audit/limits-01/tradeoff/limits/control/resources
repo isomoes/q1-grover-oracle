@@ -1,0 +1,16 @@
+mem_available_KiB=63544276 reserve_KiB=32913904
+memory.max=2147483648
+memory.high=1610612736
+memory.swap.max=0
+cpu.max=100000 100000
+pids.max=128
+started=2026-12-18T21:40:09Z
+finished=2026-12-18T21:40:53Z
+memory.peak=20004864
+low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+command_exit=0

@@ -1,0 +1,1 @@
+615 2048 timeout -k 5 600 env -C /root/q1-grover-oracle/apaper/result/2026-12-18-borrowed-tradeoff/independent/attempt-01 python3 -EB /root/q1-grover-oracle/apaper/code/borrowed_depth/tradeoff/independent/solve.py 18 

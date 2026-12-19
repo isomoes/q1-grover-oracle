@@ -1,0 +1,1 @@
+600 4096 bash -ec $'cd apaper/theory\nlake env lean -j1 "$1"' run /root/q1-grover-oracle/apaper/result/2026-12-18-borrowed-tradeoff/partition-01/Probe8.lean 

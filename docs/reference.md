@@ -1,89 +1,98 @@
-# References: Q1 Grover oracle optimization
+# References: borrowed-qubit CNOT circuits
 
-Curated on **2026-09-10**, starting from the [parent survey](https://github.com/isomoes/paper-plan/blob/23c2b0707c7f9d5c19ed243f119208344dc5307a/docs/research-pq-symmetric/survey.md), whose literature cutoff is 2026-09-08. This is a focused reading list, not a citation-count ranking or exhaustive review. It prioritizes established algorithmic foundations and directly relevant work in EUROCRYPT, ASIACRYPT, PQCrypto, Quantum, and IEEE QCE. G09 is a separately labeled preprint.
+This reading list supports the component study of all-to-all CNOT circuits with
+strictly restored borrowed wires and the separate directed-path alternative. It uses
+the stable paper IDs and citation keys maintained in the
+[workspace registry](../apaper/landscape/papers.json) and
+[landscape bibliography](../apaper/landscape/references.bib). Search coverage,
+version notes, and evidence limits are recorded in the
+[landscape report](../apaper/landscape/report.md).
 
-[BibTeX entries](references.bib) use the citation keys shown below. Metadata and abstracts were checked where stated; no paper's proofs, circuits, or numerical tables have been independently reproduced for this initialization. Parent-survey A identifiers preserve provenance. Where a revised ePrint is cited, its date matters independently of the conference year.
+## Core prior work for the current component
 
-## Reading order
+### P47 — minimal CNOT synthesis with zero-initialized workspace
 
-Read **G01 → G02 → G03** for search and full-oracle accounting, **G04 → G05 → G06** for AES optimization, then **G07** for compute/uncompute techniques and **G08** for a second implementation case. Evaluate **G09** after establishing a reproducible baseline.
+Chaoyang Qin, Jialiang Tang, Xiaohan Shan, and Xiaoming Sun. **On the Complexity of
+Minimal CNOT Circuit Synthesis.** Preprint v1, 2026-11-30.
+[arXiv:2611.40889](https://arxiv.org/html/2611.40889v1#S4).
 
-## Core papers
+Closest exact result: its three-layer normal form, saturation bound and five-data-wire
+4→3 example use work bits that start and end in the zero state. Check the workspace
+semantics before comparing with arbitrary borrowed inputs.
 
-### G01. Grover's search algorithm
+### P65 — alternating four-part borrowed relay
 
-Lov K. Grover. **A Fast Quantum Mechanical Algorithm for Database Search.** STOC 1996, pp. 212–219.
+Yu Li, Guojing Tian, Xiaoyu He, Junhong Nie, Jiadong Zhu, and Xiaoming Sun.
+**Preparation of Hamming-Weight-Preserving Quantum States with Log-Depth Quantum
+Circuits.** arXiv:2508.14470, v1 2025 / v2 2026.
+[arXiv](https://arxiv.org/html/2508.14470v2#Thmlemma8).
 
-Sources: [author preprint](https://arxiv.org/abs/quant-ph/9605043), [ACM DOI](https://doi.org/10.1145/237814.237866). Citation key: `Grover1996Search`.
+Lemma 8 gives the four-part alternating relay on a borrowed wire. The local
+four-layer classification starts from arbitrary four-layer matchings, not from that
+template alone.
 
-The foundation for unstructured quantum key search. Use it to distinguish iteration/query complexity from the gate cost of implementing a cipher predicate. For this project, marked keys are those satisfying the entire classical transcript, so the number of solutions and final key verification must be specified. The author preprint was accessed; the ACM landing-page request failed during this check.
+### P64 — asymptotic catalytic workspace tradeoff
 
-### G02. Early AES resource baseline
+Marten Folkertsma, Ian Mertz, Sergii Strelchuk, and Sathyawageeswar Subramanian.
+**Fast Cliffords When Your Quantum Memory Is Full.** Preprint, 2026.
+[arXiv:2609.40144](https://arxiv.org/html/2609.40144v1#Thmtheorem12).
 
-Markus Grassl, Brandon Langenberg, Martin Roetteler, and Rainer Steinwandt. **Applying Grover's Algorithm to AES: Quantum Resource Estimates.** PQCrypto 2016, pp. 29–43.
+Gives an asymptotic space–depth tradeoff for reversible binary matrices with catalytic
+workspace restored unchanged. Its interface matches arbitrary unknown workspace, but
+the constants do not settle small-depth thresholds.
 
-Sources: [Springer publication](https://link.springer.com/chapter/10.1007/978-3-319-29360-8_3), [author preprint](https://arxiv.org/abs/1512.04965). Citation key: `GrasslLRS2016AES`.
+### P71 — space–depth tradeoffs with zero-initialized ancillas
 
-A foundational Clifford+T resource analysis for AES-128/192/256 key search using classical plaintext/ciphertext pairs. Use it as a historical width, gate-count, and depth baseline. Its preprint appeared in 2015; the formal publication is 2016. Compare with later corrected and optimized circuits under consistent assumptions. Authors, venue, pages, and DOI were checked against Springer.
+Jiaqing Jiang, Xiaoming Sun, Shang-Hua Teng, Bujiao Wu, Kewen Wu, and Jialin Zhang.
+**Optimal Space-Depth Trade-Off of CNOT Circuits in Quantum Logic Synthesis.**
+SODA 2020; arXiv v3, 2022. [arXiv:1907.05087](https://ar5iv.labs.arxiv.org/html/1907.05087v3).
 
-### G03. Complete Grover oracles and depth restrictions — parent A04
+Contains zero-initialized workspace constructions and the zero-workspace lower bound
+used in the prior-work comparison. Check how an initially unknown work register can
+affect the target block before combining statements.
 
-Samuel Jaques, Michael Naehrig, Martin Roetteler, and Fernando Virdia. **Implementing Grover Oracles for Quantum Key Search on AES and LowMC.** EUROCRYPT 2020, Part II, pp. 280–310.
+### P72 — CNOT permutation gate counts
 
-Sources: [ePrint 2019/1146](https://eprint.iacr.org/2019/1146), [publication DOI](https://doi.org/10.1007/978-3-030-45724-2_10). Citation key: `JaquesNRV2020Grover`.
+Alan Bu, Evan Fan, and Robert Joo. **Minimum Synthesis Cost of CNOT Circuits.**
+QIP 2025; [preprint](https://arxiv.org/pdf/2408.07898v1#page=9).
 
-The main reproduction starting point: complete Q# oracle implementations and estimates under depth restrictions, including depth-times-width costs. The official ePrint page states that the **2023-06-07 revision corrects AES estimates affected by Q# bugs; LowMC estimates were not revised**. Pin the paper and artifact revisions before comparing numbers. The revision warning and publication identity were rechecked on IACR.
+Gives the $3(n-c)$ gate-count formula for permutations with $c$ cycles and a depth
+statement for long cycles. The local depth classification concerns arbitrary matching
+layers and strict borrowed-wire restoration.
 
-### G04. AES linear layers and pipeline structure — parent A17
+### P81 — identity-extension conjecture
 
-Haotian Shi and Xiutao Feng. **Quantum Circuits of AES with a Low-Depth Linear Layer and a New Structure.** ASIACRYPT 2024, Part VIII, pp. 358–395.
+Jens Emil Christensen, Søren Fuglede Jørgensen, Andreas Pavlogiannis, and Jaco van de
+Pol. **On Exact Sizes of Minimal CNOT Circuits.** RC 2025;
+[arXiv:2503.01467v2](https://arxiv.org/html/2503.01467v2#Thmconjecture2).
 
-Sources: [ePrint 2024/381](https://eprint.iacr.org/2024/381), [Springer publication](https://link.springer.com/chapter/10.1007/978-981-96-0944-4_12). Citation key: `ShiFeng2024AESCircuits`.
+Conjecture 2 concerns unrestricted minimum gate count under adjoining identity wires.
+Keep that quantifier separate from depth deadlines and from the local four-layer
+width/gate thresholds.
 
-Study CNOT synthesis for linear layers and the interaction between cipher structure, depth, and ancillas. Distinguish encryption-oracle improvements from the full key-search phase oracle. IACR's 2024-10-06 revision and ASIACRYPT identity were rechecked; pages and DOI follow the parent survey's publisher verification. The conference year is 2024, while Springer's citation copyright year is 2025.
+### P68 — parallel quantum computation and permutation bounds
 
-### G05. Nonlinear components with low T-depth or width — parent A10
+Cristopher Moore and Martin Nilsson. **Parallel Quantum Computation and Quantum Codes.**
+SIAM J. Comput., 2001; [early preprint](https://arxiv.org/html/quant-ph/9804034v2#S1).
 
-Zhenyu Huang, Fuxin Zhang, and Dongdai Lin. **Constructing Quantum Implementations with the Minimal T-depth or Minimal Width and Their Applications.** EUROCRYPT 2025; revised ePrint 2025/212.
+Provides classical parallelization bounds for reversible/permutation circuits that are
+used as background for the six-layer upper bound. Its auxiliary-wire initial/final
+state conventions differ from the strict borrowed interface.
 
-Source: [official ePrint and publication label](https://eprint.iacr.org/2025/212). Citation key: `HuangZL2025Minimal`.
+## Directed-path alternative
 
-Provides constructions for Boolean functions and field inversion, with AES S-box and SHA3 applications. Read the low-T-depth and low-width constructions as different resource tradeoffs. Any minimality statement is relative to the paper's specified setting. IACR identifies the 2025-03-04 version as a major revision of a EUROCRYPT 2025 paper. The bibliography cites that ePrint version; unverified formal page/DOI fields are omitted.
+### P59 — remote gates on constrained paths
 
-### G06. Joint AES synthesis for low D×W — parent A11
-
-Haoyu Liao and Qingbin Luo. **Quantum Circuit Synthesis for AES with Low DW-Cost.** ASIACRYPT 2025; revised ePrint 2025/1494.
-
-Sources: [official ePrint](https://eprint.iacr.org/2025/1494), [Springer publication](https://link.springer.com/chapter/10.1007/978-981-95-5096-8_15). Citation key: `LiaoLuo2025DW`.
-
-Directly relevant to coordinating in-place S-boxes, round functions, and key expansion. The **2025-11-27 revision adds Clifford+T estimates for AES-128 encryption and Grover oracles**. Compare complete circuits using the same gate model; reported percentage savings do not transfer automatically between cost models. IACR's venue and revision were rechecked. The BibTeX entry identifies the revised ePrint rather than mixing proceedings and revision metadata.
-
-### G07. Temporary logical-AND and uncomputation
-
-Craig Gidney. **Halving the Cost of Quantum Addition.** Quantum 2, article 74, 2018.
-
-Sources: [journal publication](https://doi.org/10.22331/q-2018-06-18-74), [author preprint](https://arxiv.org/abs/1709.06648). Citation key: `Gidney2018Addition`.
-
-A useful source for temporary logical-AND constructions and compute/uncompute cost asymmetry, including applications to Grover oracles. Check ancilla and measurement conditions before adopting the technique; the resulting resource model can differ from a strictly unitary circuit. Journal metadata and abstract were checked directly. This is a component technique, not an AES attack-cost result.
-
-### G08. Another complete key-search implementation — parent A22
-
-Simone Perriello, Alessandro Barenghi, and Gerardo Pelosi. **A Quantum Circuit to Execute a Key-Recovery Attack Against the DES and 3DES Block Ciphers.** IEEE QCE 2024, pp. 1–12.
-
-Sources: [publication DOI](https://doi.org/10.1109/QCE60285.2024.00011), [authors' artifact](https://github.com/paper-codes/2024-QCE), [IEEE accepted-paper list](https://qce.quantum.ieee.org/2024/wp-content/uploads/sites/8/2024/08/QCE24-Accepted-Technical-Papers-by-Track-QALG-QSYS-QAPP-QPHO-QNET-QTEM-QML.pdf). Citation key: `PerrielloBP2024DES`.
-
-A cross-cipher implementation reference for complete key recovery and reproducibility. Its role is methodological; it does not define the initial AES baseline. Metadata follows the parent survey's 2026-09-09 check of IEEE, DBLP, and the author artifact. The parent audit could not access the IEEE DOI landing page. The artifact has not been run here.
-
-## Preprint to evaluate
-
-### G09. Bounded SMT circuit synthesis — parent A16
-
-Youbo Guo, Fengrong Zhang, Lei Liao, Yongzhuang Wei, Baocang Wang, and Xiaogang Zhou. **Novel SMT Encoding for Quantum Circuit Optimization.** Cryptology ePrint Archive, 2026/1815.
-
-Source: [official preprint](https://eprint.iacr.org/2026/1815). Citation key: `GuoZLWWZ2026SMT`.
-
-**Preprint; formal acceptance unverified.** Received 2026-08-27 and approved 2026-08-28 in the checked record. A candidate source for small S-box and linear-layer synthesis experiments. Independently validate witnesses and optimality bounds within the stated gate set, ancilla restrictions, and objective. NCT gate optimality does not establish a Clifford+T or full-oracle optimum.
+See the [landscape map](../apaper/landscape/report.md#2026-12-18首篇组件选型) for
+P59 and the nearby P38–P63 entries. The local directed-path study proves exact
+per-edge budget feasibility and Pareto minimal vectors for a rightward adjacent CNOT
+chain, with a synthesizer and finite-search cross-checks. Its model excludes reverse
+gates and free basis changes; physical hardware claims are outside scope.
 
 ## Citation maintenance
 
-Retain exact author lists and publication identities; distinguish conference year from later online/copyright dates. Record any later revision and the specific theorem/table used by an experiment. Add numerical comparisons only after checking the same gate set, workspace semantics, pair count, and success-probability target. Do not treat this curated selection as evidence that a proposed optimization is novel.
+Retain exact author lists and publication identities; distinguish conference year from
+later online/copyright dates. Record any later revision and the specific
+theorem/table used by an experiment. Add numerical comparisons only after checking the
+same gate set, workspace semantics, wire-label convention and cost model. Do not treat
+this curated selection as evidence that a proposed optimization is novel.

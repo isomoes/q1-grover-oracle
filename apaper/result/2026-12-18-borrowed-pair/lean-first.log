@@ -1,0 +1,14 @@
+✖ [759/759] Building Q1Grover.BorrowedPair9 (252s)
+trace: .> LEAN_PATH=/root/q1-grover-oracle/apaper/theory/.lake/packages/Cli/.lake/build/lib/lean:/root/q1-grover-oracle/apaper/theory/.lake/packages/batteries/.lake/build/lib/lean:/root/q1-grover-oracle/apaper/theory/.lake/packages/Qq/.lake/build/lib/lean:/root/q1-grover-oracle/apaper/theory/.lake/packages/aesop/.lake/build/lib/lean:/root/q1-grover-oracle/apaper/theory/.lake/packages/proofwidgets/.lake/build/lib/lean:/root/q1-grover-oracle/apaper/theory/.lake/packages/importGraph/.lake/build/lib/lean:/root/q1-grover-oracle/apaper/theory/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/root/q1-grover-oracle/apaper/theory/.lake/packages/plausible/.lake/build/lib/lean:/root/q1-grover-oracle/apaper/theory/.lake/packages/mathlib/.lake/build/lib/lean:/root/q1-grover-oracle/apaper/theory/.lake/build/lib/lean /root/.elan/toolchains/leanprover--lean4---v4.31.0/bin/lean /root/q1-grover-oracle/apaper/theory/Q1Grover/BorrowedPair9.lean -o /root/q1-grover-oracle/apaper/theory/.lake/build/lib/lean/Q1Grover/BorrowedPair9.olean -i /root/q1-grover-oracle/apaper/theory/.lake/build/lib/lean/Q1Grover/BorrowedPair9.ilean -c /root/q1-grover-oracle/apaper/theory/.lake/build/ir/Q1Grover/BorrowedPair9.c --setup /root/q1-grover-oracle/apaper/theory/.lake/build/ir/Q1Grover/BorrowedPair9.setup.json --json
+error: Q1Grover/BorrowedPair9.lean:173:44: Application type mismatch: The argument
+  h
+has type
+  paths.x x✝¹ = paths.x x✝
+but is expected to have type
+  x✝¹ = x✝
+in the application
+  congrArg Fin.val h
+error: Lean exited with code 1
+Some required targets logged failures:
+- Q1Grover.BorrowedPair9
+error: build failed

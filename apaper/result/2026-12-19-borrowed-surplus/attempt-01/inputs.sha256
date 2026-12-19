@@ -1,0 +1,7 @@
+d7a0b67287b67c6cc22b8c204f7dd3897c1f0f0d95aedb24dab6bd878f300987  apaper/result/2026-12-19-borrowed-surplus/attempt-01/source.tar.gz
+3adf8839fb360c54808816d418a3f1f65724b713604b4989e4f54dadee0371c4  apaper/result/2026-12-19-borrowed-surplus/attempt-01/revision
+0a4a9d816035aaf1a2b24cde8816a923b6647024b88bc7218c1891e81839b6c9  apaper/code/borrowed_depth/projection/surplus.py
+7ff6b26a33d62f28edce5b05d12931879dd5600353b9adb16142a8cb3eab0b09  apaper/result/2026-12-19-borrowed-surplus/protocol.md
+24c059a717381597ca17edb5880376d4c9e6ad55f82ff8b2ed4f5ebe6b4d5df6  apaper/theory/borrowed-surplus.md
+a359c7526044b1a7e257c9524cd4ce71cf8ec65ab2552a66a7cfe8596c816356  apaper/code/borrowed_depth/verification/limited.sh
+0652d89b65b3492cab75815d891b12569907c7f7dd439fce8e8d8b7a6d9bc9f9  apaper/code/borrowed_depth/verification/paired.sh

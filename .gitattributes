@@ -1,0 +1,8 @@
+# The research checks compare archived inputs and outputs byte for byte.
+apaper/code/** text=auto eol=lf
+apaper/theory/** text=auto eol=lf
+apaper/synthesis/*.md text eol=lf
+tex/index.tex text eol=lf
+apaper/result/** -text
+# limited.sh records a space after each argument, including the final one.
+apaper/result/**/command whitespace=-blank-at-eol

@@ -1,0 +1,1 @@
+315 2048 timeout -k 5 300 env PYTHONPATH=/root/q1-grover-oracle/apaper/code/borrowed_depth python3 -B /root/q1-grover-oracle/apaper/code/borrowed_depth/tradeoff/search.py control 

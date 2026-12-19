@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/tmp/opencode/q1-joint.grB2FCuw/apaper/code/borrowed_depth/verification/rebuild.py", line 263, in <module>
+    build(sys.argv[1], Path(sys.argv[2]).resolve())
+  File "/tmp/opencode/q1-joint.grB2FCuw/apaper/code/borrowed_depth/verification/rebuild.py", line 233, in build
+    text = run(m, 3600, limit(m), "lake", "build", m)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/opencode/q1-joint.grB2FCuw/apaper/code/borrowed_depth/verification/rebuild.py", line 222, in run
+    require(
+  File "/tmp/opencode/q1-joint.grB2FCuw/apaper/code/borrowed_depth/verification/guards.py", line 30, in require
+    raise ValueError(message)
+ValueError: ('Q1Grover.BorrowedProfile12', 'Running as unit: q1-cnot-limited.service; invocation ID: 5c4a221605ad4b7db8a9e32f8bfd7a1b\nFinished with result: timeout\nMain processes terminated with: code=killed/status=TERM\nService runtime: 1h 124ms\nCPU time consumed: 41.688s\nMemory peak: 3.5G\nMemory swap peak: 0B\nmem_available_KiB=62742228 reserve_KiB=32913904\nmemory.max=4294967296\nmemory.high=3221225472\nmemory.swap.max=0\ncpu.max=100000 100000\npids.max=128\nstarted=2026-12-18T22:20:57Z\n')

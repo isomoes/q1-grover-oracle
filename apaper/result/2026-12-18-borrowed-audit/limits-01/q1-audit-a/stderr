@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "/root/q1-grover-oracle/apaper/code/borrowed_depth/tradeoff/audit.py", line 622, in <module>
+    certificates(found, extended)
+  File "/root/q1-grover-oracle/apaper/code/borrowed_depth/tradeoff/audit.py", line 532, in certificates
+    plans = prefixes()
+            ^^^^^^^^^^
+  File "/root/q1-grover-oracle/apaper/code/borrowed_depth/tradeoff/audit.py", line 430, in prefixes
+    limited(p / "guard", 256)
+  File "/root/q1-grover-oracle/apaper/code/borrowed_depth/tradeoff/audit.py", line 383, in limited
+    exact(path / "stderr", b"")
+  File "/root/q1-grover-oracle/apaper/code/borrowed_depth/tradeoff/audit.py", line 35, in exact
+    check(path.read_bytes() == expected, path)
+  File "/root/q1-grover-oracle/apaper/code/borrowed_depth/tradeoff/audit.py", line 31, in check
+    raise ValueError(f"审计失败：{context}")
+ValueError: 审计失败：apaper/result/2026-12-18-borrowed-tradeoff/partition-01/guard/stderr

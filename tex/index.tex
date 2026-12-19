@@ -21,7 +21,7 @@
 
 \begin{document}
 
-\title{Complete Grover Key-Search Oracles for AES-128 in the Q1 Model}
+\title{When Do Borrowed Qubits Reduce CNOT Depth?}
 
 \ifanonymous
   \author{Anonymous Submission}
@@ -38,24 +38,85 @@
 \maketitle
 
 \begin{abstract}
-  Abstract placeholder.
-  \keywords{Grover's algorithm \and Quantum cryptanalysis \and AES \and
-    Q1 model \and Reversible circuits \and Quantum resource estimation}
+  We study reversible linear transformations realized by all-to-all CNOT circuits
+  on fixed wire labels, with a workspace of arbitrary unknown initial state that
+  must be returned exactly. After each layer the CNOTs form a directed matching.
+  We determine when borrowing can reduce the number of layers, prove that five data
+  wires and one borrowed wire are necessary and sufficient at the first improvement,
+  and establish exact width and gate-count thresholds at a four-layer deadline. We
+  also give a four-layer direct-sum rule, a sharp workspace-elimination gate penalty,
+  and exact gate savings for feasible targets and repeated copies. The main new
+  mathematical steps are checked in Lean 4.
+  \keywords{Reversible circuits \and CNOT synthesis \and Borrowed ancilla \and
+    Matching depth \and Quantum circuit complexity}
 \end{abstract}
 
 \section{Introduction}\label{sec:introduction}
 
-Introduction placeholder.
+This paper studies a reversible component independently of any larger circuit.
+For fixed wire labels, the target action is $(x,y)\mapsto(Mx,y)$ on $n$ data wires
+and $b$ borrowed wires. Every input $y$ and every output must satisfy this relation,
+and the borrowed wires must be restored exactly. We ask when borrowing can reduce
+the number of parallel CNOT layers and how many borrowed wires and gates are needed.
 
-\section{Technical Overview}\label{sec:overview}
+\section{Preliminaries and Model}\label{sec:model}
 
-\section{Preliminaries}\label{sec:preliminaries}
+Define matching layers, the fixed-label interface, witness schedules, gate counts
+and borrowed-width parameters. State the comparison with zero-initialized workspace
+and asymptotic prior work.
 
-\section{Oracle Construction}\label{sec:oracle}
+\section{Four-Layer Normal Form}\label{sec:normal-form}
 
-\section{Resource Evaluation}\label{sec:evaluation}
+Give the relay structure forced by a four-layer implementation and the elimination
+procedure. State the five-wire tight example and the elimination bound.
+
+\section{Minimum Size at Any Depth}\label{sec:minimum}
+
+State and prove the existence criterion $n\ge5$ and $b\ge1$ for some map, with the
+first improvement at a five-to-four layer deadline. Explain the small-width
+exclusions and the role of arbitrary borrowed width.
+
+\section{Exact Width and Gate Thresholds}\label{sec:thresholds}
+
+Derive the least universal width $w(n)$ for all $n$ and the exact gate threshold
+$2g\ge n+h_k$ for the kth borrowed wire, with the finite-block certificates and
+their lower-bound combination.
+
+\section{Direct Sums and Sharp Penalties}\label{sec:direct-sums}
+
+State the four-layer factorization after pooling independent identity coordinates.
+Give the sharp $12k$ versus $9k$ gate separation for repeated copies and the
+projection bound for all deadlines.
+
+\section{Gate Savings for Feasible Targets}\label{sec:gate-savings}
+
+When a target is already realizable in four layers without borrowing, derive the
+minimum data width $n\ge8$, the first separating budget $\lceil(n+20)/2\rceil$, and
+the exact per-copy cost formulas. Separate the selected-witness family from the
+optimum of an arbitrary prescribed matrix.
+
+\section{Permutations and Boundary Cases}\label{sec:boundary}
+
+Prove that wire permutations always have exact minimum depth 0, 3 or 6 independently
+of borrowed width. State the five-slot deletion criterion for time-dependent
+directed connectivity as a separate boundary result.
+
+\section{Independent Checks and Formal Evidence}\label{sec:checks}
+
+Report the Lean targets, axiom audit, small-width censuses, schedule-transformer
+tests and replay records. Separate checked theorems, written arguments and finite
+computational checks.
+
+\section{Related Work}\label{sec:related}
+
+Compare with zero-initialized workspace methods, relay constructions, asymptotic
+catalytic space–depth tradeoffs and permutation gate-count results, stating the
+exact assumptions of each.
 
 \section{Conclusion}\label{sec:conclusion}
+
+Summarize the component characterization and state the remaining questions about
+individual-matrix synthesis and unrestricted-depth composition.
 
 \ifanonymous\else
 \begin{credits}
@@ -63,18 +124,7 @@ Introduction placeholder.
 \end{credits}
 \fi
 
-% Temporary: list project references until the text cites them.
-% Never use \nocite{*} with CryptoBib (it would cite the whole database).
-\nocite{
-  STOC:Grover96,
-  PQCRYPTO:GLRS16,
-  EC:JNRV20,
-  AC:ShiFen24,
-  EC:HuaZhaLin25,
-  AC:LiaLuo25,
-  Gidney2018Addition,
-  PerrielloBP2024DES,
-  GuoZLWWZ2026SMT}
+% Add \cite commands as the manuscript text is written.
 \bibliographystyle{splncs04}
 % CryptoBib (git submodule tex/cryptobib) + project-specific entries.
 % Run `git submodule update --init` after cloning.

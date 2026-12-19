@@ -1,0 +1,33 @@
+{"n":1,"data_reachable":[1,1,1,1]}
+{"n":1,"b":1,"full_layers":3,"full_two":5,"signatures":5,"identity_pairs":1,"other_pairs":4,"new_maps":0}
+{"n":1,"b":2,"full_layers":7,"full_two":31,"signatures":31,"identity_pairs":1,"other_pairs":30,"new_maps":0}
+{"n":1,"b":3,"full_layers":25,"full_two":391,"signatures":391,"identity_pairs":1,"other_pairs":390,"new_maps":0}
+{"n":1,"b":4,"full_layers":81,"full_two":4211,"signatures":4211,"identity_pairs":1,"other_pairs":4210,"new_maps":0}
+{"n":1,"b":5,"full_layers":331,"full_two":68791,"signatures":68791,"identity_pairs":1,"other_pairs":68790,"new_maps":0}
+{"n":2,"data_reachable":[3,5,6,6]}
+{"n":2,"b":1,"full_layers":7,"full_two":31,"signatures":13,"identity_pairs":25,"other_pairs":66,"new_maps":0}
+{"n":2,"b":2,"full_layers":25,"full_two":391,"signatures":219,"identity_pairs":25,"other_pairs":878,"new_maps":0}
+{"n":2,"b":3,"full_layers":81,"full_two":4211,"signatures":2869,"identity_pairs":25,"other_pairs":8058,"new_maps":0}
+{"n":2,"b":4,"full_layers":331,"full_two":68791,"signatures":50971,"identity_pairs":25,"other_pairs":120018,"new_maps":0}
+{"n":3,"data_reachable":[7,31,82,142]}
+{"n":3,"b":1,"full_layers":25,"full_two":391,"signatures":33,"identity_pairs":961,"other_pairs":4884,"new_maps":0}
+{"n":3,"b":2,"full_layers":81,"full_two":4211,"signatures":969,"identity_pairs":961,"other_pairs":37360,"new_maps":0}
+{"n":3,"b":3,"full_layers":331,"full_two":68791,"signatures":22693,"identity_pairs":961,"other_pairs":430164,"new_maps":0}
+{"n":4,"data_reachable":[25,391,3363,13134]}
+{"n":4,"b":1,"full_layers":81,"full_two":4211,"signatures":73,"identity_pairs":152881,"other_pairs":339844,"new_maps":0}
+{"n":4,"b":2,"full_layers":331,"full_two":68791,"signatures":3753,"identity_pairs":152881,"other_pairs":3663960,"new_maps":0}
+{"n":5,"data_reachable":[81,4211,123781,1921396]}
+{"n":5,"b":1,"full_layers":331,"full_two":68791,"signatures":141,"identity_pairs":17732521,"other_pairs":56185740,"new_maps":6720}
+Traceback (most recent call last):
+  File "/root/q1-grover-oracle/apaper/code/borrowed_depth/census.py", line 269, in <module>
+    classify(data, three, full, gains)
+  File "/root/q1-grover-oracle/apaper/code/borrowed_depth/census.py", line 234, in classify
+    report(example=witness(known, data, three, full, gains))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/q1-grover-oracle/apaper/code/borrowed_depth/census.py", line 227, in witness
+    replay(m, data.width, g5, bare)
+  File "/root/q1-grover-oracle/apaper/code/borrowed_depth/census.py", line 204, in replay
+    require(y == want, "incorrect circuit", x, y, want, circuit)
+  File "/root/q1-grover-oracle/apaper/code/borrowed_depth/census.py", line 18, in require
+    raise ValueError(detail)
+ValueError: ('incorrect circuit', 1, 12, 10, (((0, 1),), ((1, 2), (3, 4)), ((2, 3),), ((2, 1), (3, 0)), ((0, 2), (4, 3))))

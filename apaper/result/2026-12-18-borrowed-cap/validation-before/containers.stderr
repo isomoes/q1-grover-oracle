@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/root/q1-grover-oracle/apaper/code/borrowed_depth/check_cap.py", line 435, in <module>
+    {
+  File "/root/q1-grover-oracle/apaper/code/borrowed_depth/check_cap.py", line 429, in containers
+    assert valid == 8 and all(v == ["ValueError"] * 3 for v in outcomes.values())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

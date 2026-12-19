@@ -34,3 +34,55 @@ import Q1Grover
 #guard_msgs in
 #print axioms Q1Grover.AES128.markedCount_bounds
 
+/-- info: 'Q1Grover.PathCX.Layout.Correct.low_right' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms Q1Grover.PathCX.Layout.Correct.low_right
+
+/-- info: 'Q1Grover.PathCX.Layout.Correct.dominates' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms Q1Grover.PathCX.Layout.Correct.dominates
+
+/-- info: 'Q1Grover.PathCX.Layout.word_correct' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms Q1Grover.PathCX.Layout.word_correct
+
+/-- info: 'Q1Grover.PathCX.Layout.word_count' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms Q1Grover.PathCX.Layout.word_count
+
+/-- info: 'Q1Grover.PathCX.Layout.budgets_iff' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms Q1Grover.PathCX.Layout.budgets_iff
+
+/-- info: 'Q1Grover.PathCX.Layout.cutBounds_iff' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms Q1Grover.PathCX.Layout.cutBounds_iff
+
+/-- info: 'Q1Grover.PathCX.Layout.Correct.center_le' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms Q1Grover.PathCX.Layout.Correct.center_le
+
+/-- info: 'Q1Grover.PathCX.Layout.correct_iff_coherent' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms Q1Grover.PathCX.Layout.correct_iff_coherent
+
+/-- info: 'Q1Grover.PathCX.Layout.gap_iff' depends on axioms: [propext, Quot.sound] -/
+#guard_msgs in
+#print axioms Q1Grover.PathCX.Layout.gap_iff
+
+/-- info: 'Q1Grover.PathCX.Layout.Gap.unique' depends on axioms: [propext, Quot.sound] -/
+#guard_msgs in
+#print axioms Q1Grover.PathCX.Layout.Gap.unique
+
+/-- info: 'Q1Grover.PathCX.Layout.Gap.pareto' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms Q1Grover.PathCX.Layout.Gap.pareto
+
+/-- info: 'Q1Grover.PathCX.Layout.Correct.dominates_gap' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms Q1Grover.PathCX.Layout.Correct.dominates_gap
+
+/-- info: 'Q1Grover.PathCX.Layout.pareto_iff' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms Q1Grover.PathCX.Layout.pareto_iff
+

@@ -1,0 +1,1 @@
+15 256 bash -ec $'test "$LEAN_NUM_THREADS" = 1\ncat /proc/self/cgroup\nif bash apaper/code/borrowed_depth/verification/limited.sh apaper/result/2026-12-18-borrowed-tradeoff/partition-01/conflict 10 256 true; then exit 1; fi\ntest ! -f apaper/result/2026-12-18-borrowed-tradeoff/partition-01/conflict/resources\necho exclusive' 

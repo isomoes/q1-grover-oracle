@@ -1,0 +1,2 @@
+# Optional amplitude check for the directed-path CNOT pilot (CPython 3.12.3).
+qiskit==2.6.2

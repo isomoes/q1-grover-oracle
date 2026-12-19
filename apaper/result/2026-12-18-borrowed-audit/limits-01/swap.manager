@@ -1,0 +1,23 @@
+Running as unit: q1-cnot-limited.service; invocation ID: 2773f9d55eab42a79cf9a70fad7e6d83
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 242ms
+CPU time consumed: 243ms
+Memory peak: 768.0K
+Memory swap peak: 0B
+mem_available_KiB=63561264 reserve_KiB=32913904
+memory.max=2147483648
+memory.high=1610612736
+memory.swap.max=0
+cpu.max=100000 100000
+pids.max=128
+started=2026-12-18T21:40:53Z
+finished=2026-12-18T21:40:53Z
+memory.peak=13967360
+low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+command_exit=0

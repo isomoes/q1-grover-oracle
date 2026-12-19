@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/root/q1-grover-oracle/apaper/code/borrowed_depth/check_tighten.py", line 208, in <module>
+    {"control": control, "six": six, "residue": residue}[sys.argv[1]]()
+  File "/root/q1-grover-oracle/apaper/code/borrowed_depth/check_tighten.py", line 144, in six
+    out = check(6, 2, [l + list(first), u, v, r + list(last)])
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/q1-grover-oracle/apaper/code/borrowed_depth/check_tighten.py", line 28, in check
+    out = tighten(n, b, layers)
+          ^^^^^^^^^^^^^^^^^^^^^
+  File "/root/q1-grover-oracle/apaper/code/borrowed_depth/tighten.py", line 122, in tighten
+    hole = _move(n, r, table) or _move(n, r, table[::-1])
+           ^^^^^^^^^^^^^^^^^^
+  File "/root/q1-grover-oracle/apaper/code/borrowed_depth/tighten.py", line 23, in _move
+    (left if left.free(p) else v).add(*u.pop(x if forward else p))
+  File "/root/q1-grover-oracle/apaper/code/borrowed_depth/normalize.py", line 28, in add
+    raise ValueError("layer is not a matching")
+ValueError: layer is not a matching

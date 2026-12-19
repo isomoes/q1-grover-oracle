@@ -1,0 +1,9 @@
+{"rows":[2,4,1],"dual":[2,4,1],"outer":49,"prefixes":[19,46,44,70],"distinct":16,"wide":0,"both":0}
+{"rows":[1,4,8,2],"dual":[1,4,8,2],"outer":625,"prefixes":[55,1639,2544,2284,3268],"distinct":112,"wide":0,"both":0}
+{"rows":[1,4,8,3],"dual":[3,4,8,2],"outer":625,"prefixes":[71,1096,1272,1210,1129],"distinct":10,"wide":0,"both":0}
+{"rows":[1,5,9,3],"dual":[15,4,8,2],"outer":625,"prefixes":[49,484,440,216,188],"distinct":2,"wide":0,"both":0}
+{"rows":[2,4,8,1],"dual":[2,4,8,1],"outer":625,"prefixes":[81,172,110,128,272],"distinct":32,"wide":32,"both":0}
+{"rows":[2,4,8,3],"dual":[3,4,8,1],"outer":625,"prefixes":[64,312,271,294,54],"distinct":4,"wide":6,"both":0}
+{"rows":[2,4,8,11],"dual":[3,4,9,1],"outer":625,"prefixes":[46,196,160,58,57],"distinct":5,"wide":0,"both":0}
+{"rows":[2,4,9,10],"dual":[11,4,1,9],"outer":625,"prefixes":[52,106,101,34,188],"distinct":4,"wide":0,"both":0}
+{"rows":[2,14,7,4],"dual":[11,8,1,13],"outer":625,"prefixes":[65,146,142,166,272],"distinct":36,"wide":36,"both":0}

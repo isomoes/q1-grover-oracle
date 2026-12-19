@@ -1,0 +1,1 @@
+30 256 python3 -EB apaper/code/borrowed_depth/verification/sentry.py --test 

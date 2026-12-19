@@ -1,0 +1,15 @@
+60ce1518528a3680afd6bed2f26e92da227d0840b9913835a0c48a0904781b7f  apaper/result/2026-12-18-borrowed-projection/attempt-01/source.tar.gz
+3adf8839fb360c54808816d418a3f1f65724b713604b4989e4f54dadee0371c4  apaper/result/2026-12-18-borrowed-projection/attempt-01/revision
+1f15d26459a07f06a53706f3f1689d22482a9deca3003272593d389ca364d7f5  apaper/result/2026-12-18-borrowed-projection/protocol.md
+a56fe0418bb6708913d9a2169eb0ad08ddf6c2a6e1c058bb385b2956d59575d9  apaper/theory/borrowed-projection.md
+a359c7526044b1a7e257c9524cd4ce71cf8ec65ab2552a66a7cfe8596c816356  apaper/code/borrowed_depth/verification/limited.sh
+5d6b6c8fb592f05a7fffb1f09182f4900dc725a887fa1422e78b6c8a3fcd6849  apaper/code/borrowed_depth/tradeoff/family.py
+9d651b0dfc0beec9827f2857413040b2dc43ef77e84c8eeafd31c9c7b32a608d  apaper/code/borrowed_depth/projection/check.py
+8496776119f0a2d90ef25835a5f83bbd660bf7dc4d36aa499febb76efaeec92a  apaper/code/borrowed_depth/projection/bounds.py
+894af17b1e841f7eab6ccdb1c573b23849514a218d0dca77ee377b69e2b22979  apaper/result/2026-12-18-borrowed-tradeoff/fourteen/both.out
+3b02ab08aa8727316c3ac20d2c6e525bd08776739fc7f243ecf882ac0c363bc5  apaper/result/2026-12-18-borrowed-tradeoff/nine_data/first/raw.out
+7cee398e9fc546253e74badbe28d7d2377197bfbd42401b0ae9257fe1260334e  apaper/result/2026-12-18-borrowed-tradeoff/independent/attempt-01/logs/09.out
+1e243f6dcb561453843dfc7b006eb8b7f03e8124110d0f276dc284d12e67093b  apaper/result/2026-12-18-borrowed-tradeoff/independent/attempt-01/logs/18.out
+6a5e2c099abc6aad98f9225b942b1365fdce93672c3ce8b89dbb2995de3e6754  apaper/result/2026-12-18-borrowed-tradeoff/independent/attempt-01/logs/21.out
+e4d059be0ba6e3c14c17288551912be3e4e3174ce3ec3cd9b6a09651e1d77eca  apaper/result/2026-12-18-borrowed-tradeoff/independent/attempt-01/logs/23.out
+16252c991b4a85579841a2183d273bf1a59f5890d4e5774adeddbb9591cce868  apaper/result/2026-12-18-borrowed-tradeoff/independent/attempt-01/logs/25.out
